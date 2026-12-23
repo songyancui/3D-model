@@ -1,0 +1,201 @@
+{
+  "name": "零跑 A10 2026 款 505 激光雷达版",
+  "timings": [
+    [
+      "front",
+      70682
+    ],
+    [
+      "handle",
+      73969
+    ],
+    [
+      "door",
+      75741
+    ],
+    [
+      "rear",
+      79182
+    ],
+    [
+      "open",
+      80285
+    ],
+    [
+      "side",
+      84872
+    ],
+    [
+      "driver-side-open",
+      89554
+    ],
+    [
+      "zoom",
+      91220
+    ],
+    [
+      "cockpit",
+      92600
+    ],
+    [
+      "cockpit-drag",
+      92930
+    ],
+    [
+      "cockpit-reset",
+      93687
+    ],
+    [
+      "console",
+      94192
+    ],
+    [
+      "switch",
+      94681
+    ],
+    [
+      "lounge",
+      95186
+    ],
+    [
+      "top",
+      95642
+    ],
+    [
+      "paint",
+      96206
+    ],
+    [
+      "mobile-handle",
+      99975
+    ],
+    [
+      "mobile-front",
+      100347
+    ],
+    [
+      "mobile-cockpit",
+      100721
+    ],
+    [
+      "mobile-open",
+      101091
+    ]
+  ],
+  "layout": [
+    {
+      "label": "front",
+      "results": []
+    },
+    {
+      "label": "handle",
+      "results": []
+    },
+    {
+      "label": "door",
+      "results": []
+    },
+    {
+      "label": "rear",
+      "results": []
+    },
+    {
+      "label": "open",
+      "results": []
+    },
+    {
+      "label": "side",
+      "results": []
+    },
+    {
+      "label": "driver-side-open",
+      "results": []
+    },
+    {
+      "label": "zoom",
+      "results": []
+    },
+    {
+      "label": "cockpit",
+      "results": []
+    },
+    {
+      "label": "cockpit-drag",
+      "results": []
+    },
+    {
+      "label": "cockpit-reset",
+      "results": []
+    },
+    {
+      "label": "console",
+      "results": []
+    },
+    {
+      "label": "switch",
+      "results": []
+    },
+    {
+      "label": "lounge",
+      "results": []
+    },
+    {
+      "label": "top",
+      "results": []
+    },
+    {
+      "label": "paint",
+      "results": []
+    },
+    {
+      "label": "mobile-handle",
+      "results": []
+    },
+    {
+      "label": "mobile-front",
+      "results": []
+    },
+    {
+      "label": "mobile-cockpit",
+      "results": []
+    },
+    {
+      "label": "mobile-open",
+      "results": []
+    },
+    {
+      "label": "320x568",
+      "results": []
+    },
+    {
+      "label": "360x800",
+      "results": []
+    },
+    {
+      "label": "430x900",
+      "results": []
+    },
+    {
+      "label": "768x1024",
+      "results": []
+    },
+    {
+      "label": "840x390",
+      "results": []
+    },
+    {
+      "label": "1024x680",
+      "results": []
+    },
+    {
+      "label": "1280x800",
+      "results": []
+    },
+    {
+      "label": "1580x920",
+      "results": []
+    }
+  ],
+  "externals": [],
+  "errors": []
+}

@@ -1,0 +1,13 @@
+{
+  "name":"小米 SU7 2024 款 标准版","aliases":["小米su7","su7","xiaomi su7","2024款小米su7","小米su7标准版","小米su7 2024","2024小米su7标准版"],
+  "market":"中国大陆","stage":"prototype","generator":"parametric","body":"sedan","steering":"left",
+  "size":[4997,1963,1455,3000],"tracks":[1693,1699],"tyre":[245,45,19],"frontOverhang":965,
+  "seats":[2,3],"doors":["DoorFL","DoorFR","DoorRL","DoorRR","Trunk"],
+  "plate":"SU7","paint":"#72abbf","interior":"#c9c5bd","quilt":false,"dash":"dual",
+  "shape":{"belt":0.586,"floor":0.162,"windStart":0.293,"windEnd":0.449,"backStart":0.638,"backEnd":0.869,"doorCuts":[0.284,0.514,0.764],"rows":[0.456,0.656],"lamp":"drop","spokes":5,"frameless":true},
+  "sources":[
+    ["标准版尺寸、轴距与 19 英寸轮胎","https://s1.xiaomiev.com/activity-outer-assets/0328/env/SU7%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE%E8%A1%A8328.pdf"],
+    ["轮距、四扇侧门、五座三厢","https://detail.zol.com.cn/series/2530/70155/param_10848717_0_1.html"]
+  ],
+  "estimates":["造型初稿，前悬、断面、灯形、内外配色、座舱细节和车门行程均为近似。","尚需同款正侧、前后斜、门把与内板实拍配准。前备厢未设动作。"]
+}

@@ -1,0 +1,1508 @@
+{
+  "file": "model.glb",
+  "sha256": "d011e44de97b08a135976dc5116b7bf0f33ba145edf0f467cbd267ab41eae991",
+  "samples": [
+    0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.35,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1
+  ],
+  "steps": [
+    {
+      "check": "DoorFL × frame 0",
+      "contacts": []
+    },
+    {
+      "check": "DoorRL × frame 0",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRL 0",
+      "contacts": []
+    },
+    {
+      "check": "DoorFR × frame 0",
+      "contacts": []
+    },
+    {
+      "check": "DoorRR × frame 0",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRR 0",
+      "contacts": []
+    },
+    {
+      "check": "Liftgate × frame 0",
+      "contacts": []
+    },
+    {
+      "check": "Struts × frame 0",
+      "contacts": []
+    },
+    {
+      "check": "Struts × gate 0",
+      "contacts": []
+    },
+    {
+      "check": "DoorFL × frame 0.05",
+      "contacts": []
+    },
+    {
+      "check": "DoorRL × frame 0.05",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRL 0.05",
+      "contacts": []
+    },
+    {
+      "check": "front 0.05 × DoorRL 0.05",
+      "contacts": []
+    },
+    {
+      "check": "DoorFR × frame 0.05",
+      "contacts": []
+    },
+    {
+      "check": "DoorRR × frame 0.05",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRR 0.05",
+      "contacts": []
+    },
+    {
+      "check": "front 0.05 × DoorRR 0.05",
+      "contacts": []
+    },
+    {
+      "check": "Liftgate × frame 0.05",
+      "contacts": []
+    },
+    {
+      "check": "Struts × frame 0.05",
+      "contacts": []
+    },
+    {
+      "check": "Struts × gate 0.05",
+      "contacts": []
+    },
+    {
+      "check": "DoorFL × frame 0.1",
+      "contacts": []
+    },
+    {
+      "check": "DoorRL × frame 0.1",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRL 0.1",
+      "contacts": []
+    },
+    {
+      "check": "front 0.1 × DoorRL 0.1",
+      "contacts": []
+    },
+    {
+      "check": "DoorFR × frame 0.1",
+      "contacts": []
+    },
+    {
+      "check": "DoorRR × frame 0.1",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRR 0.1",
+      "contacts": []
+    },
+    {
+      "check": "front 0.1 × DoorRR 0.1",
+      "contacts": []
+    },
+    {
+      "check": "Liftgate × frame 0.1",
+      "contacts": []
+    },
+    {
+      "check": "Struts × frame 0.1",
+      "contacts": []
+    },
+    {
+      "check": "Struts × gate 0.1",
+      "contacts": []
+    },
+    {
+      "check": "DoorFL × frame 0.15",
+      "contacts": []
+    },
+    {
+      "check": "DoorRL × frame 0.15",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRL 0.15",
+      "contacts": []
+    },
+    {
+      "check": "front 0.15 × DoorRL 0.15",
+      "contacts": []
+    },
+    {
+      "check": "DoorFR × frame 0.15",
+      "contacts": []
+    },
+    {
+      "check": "DoorRR × frame 0.15",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRR 0.15",
+      "contacts": []
+    },
+    {
+      "check": "front 0.15 × DoorRR 0.15",
+      "contacts": []
+    },
+    {
+      "check": "Liftgate × frame 0.15",
+      "contacts": []
+    },
+    {
+      "check": "Struts × frame 0.15",
+      "contacts": []
+    },
+    {
+      "check": "Struts × gate 0.15",
+      "contacts": []
+    },
+    {
+      "check": "DoorFL × frame 0.2",
+      "contacts": []
+    },
+    {
+      "check": "DoorRL × frame 0.2",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRL 0.2",
+      "contacts": []
+    },
+    {
+      "check": "front 0.2 × DoorRL 0.2",
+      "contacts": []
+    },
+    {
+      "check": "DoorFR × frame 0.2",
+      "contacts": []
+    },
+    {
+      "check": "DoorRR × frame 0.2",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRR 0.2",
+      "contacts": []
+    },
+    {
+      "check": "front 0.2 × DoorRR 0.2",
+      "contacts": []
+    },
+    {
+      "check": "Liftgate × frame 0.2",
+      "contacts": []
+    },
+    {
+      "check": "Struts × frame 0.2",
+      "contacts": []
+    },
+    {
+      "check": "Struts × gate 0.2",
+      "contacts": []
+    },
+    {
+      "check": "DoorFL × frame 0.25",
+      "contacts": []
+    },
+    {
+      "check": "DoorRL × frame 0.25",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRL 0.25",
+      "contacts": []
+    },
+    {
+      "check": "front 0.25 × DoorRL 0.25",
+      "contacts": []
+    },
+    {
+      "check": "DoorFR × frame 0.25",
+      "contacts": []
+    },
+    {
+      "check": "DoorRR × frame 0.25",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRR 0.25",
+      "contacts": []
+    },
+    {
+      "check": "front 0.25 × DoorRR 0.25",
+      "contacts": []
+    },
+    {
+      "check": "Liftgate × frame 0.25",
+      "contacts": []
+    },
+    {
+      "check": "Struts × frame 0.25",
+      "contacts": []
+    },
+    {
+      "check": "Struts × gate 0.25",
+      "contacts": []
+    },
+    {
+      "check": "DoorFL × frame 0.35",
+      "contacts": []
+    },
+    {
+      "check": "DoorRL × frame 0.35",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRL 0.35",
+      "contacts": []
+    },
+    {
+      "check": "front 0.35 × DoorRL 0.35",
+      "contacts": []
+    },
+    {
+      "check": "DoorFR × frame 0.35",
+      "contacts": []
+    },
+    {
+      "check": "DoorRR × frame 0.35",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRR 0.35",
+      "contacts": []
+    },
+    {
+      "check": "front 0.35 × DoorRR 0.35",
+      "contacts": []
+    },
+    {
+      "check": "Liftgate × frame 0.35",
+      "contacts": []
+    },
+    {
+      "check": "Struts × frame 0.35",
+      "contacts": []
+    },
+    {
+      "check": "Struts × gate 0.35",
+      "contacts": []
+    },
+    {
+      "check": "DoorFL × frame 0.5",
+      "contacts": []
+    },
+    {
+      "check": "DoorRL × frame 0.5",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRL 0.5",
+      "contacts": []
+    },
+    {
+      "check": "front 0.5 × DoorRL 0.5",
+      "contacts": []
+    },
+    {
+      "check": "DoorFR × frame 0.5",
+      "contacts": []
+    },
+    {
+      "check": "DoorRR × frame 0.5",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRR 0.5",
+      "contacts": []
+    },
+    {
+      "check": "front 0.5 × DoorRR 0.5",
+      "contacts": []
+    },
+    {
+      "check": "Liftgate × frame 0.5",
+      "contacts": []
+    },
+    {
+      "check": "Struts × frame 0.5",
+      "contacts": []
+    },
+    {
+      "check": "Struts × gate 0.5",
+      "contacts": []
+    },
+    {
+      "check": "DoorFL × frame 0.625",
+      "contacts": []
+    },
+    {
+      "check": "DoorRL × frame 0.625",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRL 0.625",
+      "contacts": []
+    },
+    {
+      "check": "front 0.5 × DoorRL 0.625",
+      "contacts": []
+    },
+    {
+      "check": "front 0.625 × DoorRL 0.625",
+      "contacts": []
+    },
+    {
+      "check": "DoorFR × frame 0.625",
+      "contacts": []
+    },
+    {
+      "check": "DoorRR × frame 0.625",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRR 0.625",
+      "contacts": []
+    },
+    {
+      "check": "front 0.5 × DoorRR 0.625",
+      "contacts": []
+    },
+    {
+      "check": "front 0.625 × DoorRR 0.625",
+      "contacts": []
+    },
+    {
+      "check": "Liftgate × frame 0.625",
+      "contacts": []
+    },
+    {
+      "check": "Struts × frame 0.625",
+      "contacts": []
+    },
+    {
+      "check": "Struts × gate 0.625",
+      "contacts": []
+    },
+    {
+      "check": "DoorFL × frame 0.75",
+      "contacts": []
+    },
+    {
+      "check": "DoorRL × frame 0.75",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRL 0.75",
+      "contacts": []
+    },
+    {
+      "check": "front 0.5 × DoorRL 0.75",
+      "contacts": []
+    },
+    {
+      "check": "front 0.75 × DoorRL 0.75",
+      "contacts": []
+    },
+    {
+      "check": "DoorFR × frame 0.75",
+      "contacts": []
+    },
+    {
+      "check": "DoorRR × frame 0.75",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRR 0.75",
+      "contacts": []
+    },
+    {
+      "check": "front 0.5 × DoorRR 0.75",
+      "contacts": []
+    },
+    {
+      "check": "front 0.75 × DoorRR 0.75",
+      "contacts": []
+    },
+    {
+      "check": "Liftgate × frame 0.75",
+      "contacts": []
+    },
+    {
+      "check": "Struts × frame 0.75",
+      "contacts": []
+    },
+    {
+      "check": "Struts × gate 0.75",
+      "contacts": []
+    },
+    {
+      "check": "DoorFL × frame 0.875",
+      "contacts": []
+    },
+    {
+      "check": "DoorRL × frame 0.875",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRL 0.875",
+      "contacts": []
+    },
+    {
+      "check": "front 0.5 × DoorRL 0.875",
+      "contacts": []
+    },
+    {
+      "check": "front 0.875 × DoorRL 0.875",
+      "contacts": []
+    },
+    {
+      "check": "DoorFR × frame 0.875",
+      "contacts": []
+    },
+    {
+      "check": "DoorRR × frame 0.875",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRR 0.875",
+      "contacts": []
+    },
+    {
+      "check": "front 0.5 × DoorRR 0.875",
+      "contacts": []
+    },
+    {
+      "check": "front 0.875 × DoorRR 0.875",
+      "contacts": []
+    },
+    {
+      "check": "Liftgate × frame 0.875",
+      "contacts": []
+    },
+    {
+      "check": "Struts × frame 0.875",
+      "contacts": []
+    },
+    {
+      "check": "Struts × gate 0.875",
+      "contacts": []
+    },
+    {
+      "check": "DoorFL × frame 1",
+      "contacts": []
+    },
+    {
+      "check": "DoorRL × frame 1",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRL 1",
+      "contacts": []
+    },
+    {
+      "check": "front 0.5 × DoorRL 1",
+      "contacts": []
+    },
+    {
+      "check": "front 1 × DoorRL 1",
+      "contacts": []
+    },
+    {
+      "check": "DoorFR × frame 1",
+      "contacts": []
+    },
+    {
+      "check": "DoorRR × frame 1",
+      "contacts": []
+    },
+    {
+      "check": "front 0 × DoorRR 1",
+      "contacts": []
+    },
+    {
+      "check": "front 0.5 × DoorRR 1",
+      "contacts": []
+    },
+    {
+      "check": "front 1 × DoorRR 1",
+      "contacts": []
+    },
+    {
+      "check": "Liftgate × frame 1",
+      "contacts": []
+    },
+    {
+      "check": "Struts × frame 1",
+      "contacts": []
+    },
+    {
+      "check": "Struts × gate 1",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.05, 0)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.05, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.05, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.05, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.05, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.05, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.05, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.05, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.05, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.05, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.05, 1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.1, 0)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.1, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.1, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.1, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.1, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.1, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.1, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.1, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.1, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.1, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.1, 1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.15, 0)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.15, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.15, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.15, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.15, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.15, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.15, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.15, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.15, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.15, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.15, 1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.2, 0)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.2, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.2, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.2, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.2, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.2, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.2, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.2, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.2, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.2, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.2, 1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.25, 0)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.25, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.25, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.25, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.25, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.25, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.25, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.25, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.25, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.25, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.25, 1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.35, 0)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.35, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.35, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.35, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.35, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.35, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.35, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.35, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.35, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.35, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.35, 1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.5, 0)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.5, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.5, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.5, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.5, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.5, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.5, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.625, 0)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.625, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.625, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.625, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.625, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.625, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.625, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.625, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.625, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.625, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.625, 1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.75, 0)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.75, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.75, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.75, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.75, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.75, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.75, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.75, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.75, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.75, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.75, 1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.875, 0)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.875, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.875, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.875, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.875, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.875, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.875, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.875, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.875, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.875, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (0.875, 1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (1, 0)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (1, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (1, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (1, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (1, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (1, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (1, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (1, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (1, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (1, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "L adjacent (1, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.05, 0)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.05, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.05, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.05, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.05, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.05, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.05, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.05, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.05, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.05, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.05, 1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.1, 0)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.1, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.1, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.1, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.1, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.1, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.1, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.1, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.1, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.1, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.1, 1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.15, 0)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.15, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.15, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.15, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.15, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.15, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.15, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.15, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.15, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.15, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.15, 1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.2, 0)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.2, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.2, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.2, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.2, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.2, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.2, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.2, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.2, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.2, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.2, 1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.25, 0)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.25, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.25, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.25, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.25, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.25, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.25, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.25, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.25, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.25, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.25, 1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.35, 0)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.35, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.35, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.35, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.35, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.35, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.35, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.35, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.35, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.35, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.35, 1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.5, 0)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.5, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.5, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.5, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.5, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.5, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.5, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.625, 0)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.625, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.625, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.625, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.625, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.625, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.625, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.625, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.625, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.625, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.625, 1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.75, 0)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.75, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.75, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.75, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.75, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.75, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.75, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.75, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.75, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.75, 0.875)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.75, 1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.875, 0)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.875, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.875, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.875, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.875, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.875, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.875, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.875, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.875, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.875, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (0.875, 1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (1, 0)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (1, 0.05)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (1, 0.1)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (1, 0.15)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (1, 0.2)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (1, 0.25)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (1, 0.35)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (1, 0.5)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (1, 0.625)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (1, 0.75)",
+      "contacts": []
+    },
+    {
+      "check": "R adjacent (1, 0.875)",
+      "contacts": []
+    }
+  ]
+}

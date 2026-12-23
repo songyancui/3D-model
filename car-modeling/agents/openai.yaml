@@ -1,0 +1,4 @@
+interface:
+  display_name: "汽车建模"
+  short_description: "输入车型，按实车核图、建模、制作可开合车门和内饰并验收交付"
+  default_prompt: "请用 $car-modeling 按实车资料制作这款车的可交互模型，包含内饰、车门及多角度验收。"

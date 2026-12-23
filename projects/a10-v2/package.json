@@ -1,0 +1,15 @@
+{
+  "name": "car-modeling",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node engine/build.mjs",
+    "check": "node engine/audit.mjs",
+    "viewer": "node engine/pack.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.10",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "three": "^0.180.0"
+  }
+}

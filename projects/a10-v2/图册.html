@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>零跑 A10 · 橡果棕｜精修版三维图册</title>
+<style>
+:root{--ink:#30261f;--brown:#785b49;--muted:#796e65;--rule:#dfd8d0;--page:#f9f7f3;color:var(--ink);background:var(--page);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;scroll-padding-top:20px}
+*{box-sizing:border-box}
+body,h1,h2,p,figure{margin:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;padding:0;border:0;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #c79768;outline-offset:4px}
+header,main,footer{width:min(1350px,90%);margin:auto}
+header,nav,.flex,.label,.footlinks,.zoomnav{display:flex;align-items:center}
+header,.label,.flex{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid var(--rule)}
+.mark{letter-spacing:.16em;font-size:12px;font-weight:600}
+.mark strong{font-size:17px;letter-spacing:.07em;vertical-align:-1px;margin-right:16px}
+nav,.footlinks{gap:28px}
+nav{font-size:14px;color:#65574d}
+nav a:hover,.footlinks a:hover{color:var(--brown);text-decoration:underline;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns:minmax(255px,29fr) 71fr;align-items:center;gap:3%;padding:38px 0 48px}
+.eyebrow,small{font-size:11px;font-weight:500;letter-spacing:.16em;color:var(--brown)}
+h1{font-size:clamp(46px,5.2vw,80px);line-height:1.22;margin:16px 0 7px;letter-spacing:-.03em;font-weight:550}
+h1 b{font-weight:450;letter-spacing:-.055em}
+.trim{font-size:clamp(16px,1.35vw,20px);letter-spacing:.03em}
+.colors{display:flex;gap:21px;margin:25px 0 35px;color:#62564e;font-size:14px}
+.colors span:before{content:"";width:16px;height:16px;display:inline-block;border-radius:100%;background:#908074;box-shadow:inset 0 0 0 1px #24170c19;margin-right:7px;vertical-align:-3px}
+.colors span+span:before{background:#cfcac0}
+.cta{display:inline-flex;gap:27px;align-items:center;background:#574135;color:white;padding:13px 23px;border-radius:30px;font-weight:500}
+.cta:hover{background:#775a48}
+.cta svg{width:18px}
+.compare{font-size:14px;display:inline-block;color:var(--brown);margin-top:19px;border-bottom:1px solid #b1a091;padding-bottom:2px}.compare:hover{color:var(--ink)}
+.info{font-size:12px;margin-top:14px;color:var(--muted)}
+.preview{width:100%;display:block;position:relative;border-radius:5px;overflow:hidden;cursor:zoom-in;background:#ccc7c1}
+.preview img{display:block;width:100%;aspect-ratio:1.6;object-fit:contain}
+.preview:after{content:"＋";font-size:21px;color:#fff;position:absolute;right:13px;bottom:13px;background:#30261f91;display:grid;place-content:center;border-radius:50%;height:33px;width:33px}
+.preview:hover:after{background:#30261f}
+.label{font-size:14px;margin-top:11px;gap:8px}
+.label small{white-space:nowrap;letter-spacing:.08em;color:#87766a;font-variant-numeric:tabular-nums}
+section{border-top:1px solid var(--rule);padding:31px 0 49px}
+h2{font-weight:550;font-size:24px;letter-spacing:.06em}
+h2 small{margin-left:16px;vertical-align:3px}
+.grid{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));gap:25px 18px;margin-top:21px}
+footer{padding:32px 0 60px;border-top:1px solid var(--rule)}
+footer p{font-size:13px;margin-top:12px;color:var(--muted)}
+.footlinks{flex-wrap:wrap;font-size:14px;color:var(--brown);font-weight:500}
+dialog{width:100%;max-width:none;height:100%;max-height:none;border:0;margin:0;background:#1c1917;color:#fff;padding:0}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:8px}
+dialog>.flex, .zoomnav{padding:8px max(15px,4vw)}
+dialog>.flex{padding-top:max(8px,env(safe-area-inset-top))}
+dialog a,dialog button{display:inline-grid;min-width:44px;height:44px;place-items:center;border-radius:25px}
+dialog button{font-size:23px;background:#ffffff13}
+dialog button:hover{background:#ffffff30}
+dialog a{font-size:13px;margin-right:20px;color:#d9d3cc}
+.zoomnav{gap:22px;justify-content:center;font-variant-numeric:tabular-nums;padding-bottom:max(16px,env(safe-area-inset-bottom))}
+#large{width:100%;height:100%;min-height:0;object-fit:contain;user-select:none;touch-action:pan-y pinch-zoom}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:930px){
+header{padding:18px 0}.hero{padding:25px 0 35px}.colors{margin:17px 0 21px}.info{margin-top:9px}
+.grid{gap:20px 12px}.grid[style*="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:735px){
+header,main,footer{width:91%}
+header{padding:14px 0}.mark strong{font-size:14px;margin-right:0}.mark span{display:none}nav{gap:15px;font-size:13px}
+.hero{grid-template-columns:1fr;gap:21px;padding-top:23px}
+#title{font-size:13px}dialog a{margin-right:8px}.intro{position:relative}.compare{font-size:13px;margin-top:14px}.eyebrow{font-size:10px}h1{font-size:41px;margin:7px 0}.trim{font-size:15px}.colors{font-size:13px;gap:18px;margin:10px 0 0}
+.cta{font-size:13px;position:absolute;right:0;top:30px;gap:9px;padding:10px 14px}.cta svg{width:15px}.info{display:none}
+.grid{grid-template-columns:1fr;gap:22px 10px;margin-top:16px}
+h2{font-size:21px}h2 small{font-size:10px;margin-left:11px}
+section{padding:23px 0 33px}.label{margin-top:7px;font-size:13px}.label small{font-size:10px}
+.preview:after{font-size:18px;width:28px;height:28px;bottom:9px;right:9px}
+.footlinks{gap:12px 20px}footer .flex{align-items:start;gap:15px;flex-direction:column}
+}
+@media(max-width:375px){h1{font-size:35px}.cta{top:26px}.grid[style*="4"]{grid-template-columns:1fr}nav{gap:10px}}
+</style></head>
+<body id="start">
+<header><a class="mark" href="#start"><strong>A10</strong><span>三维模型图册</span></a>
+<nav aria-label="图册导航"><a href="#outside">外观</a><a href="#cabin">座舱</a><a href="#trim">门板</a><a href="#doors">开合</a><a href="#details">细节</a><a href="#files">文件</a></nav></header>
+<main>
+<div class="hero">
+<div class="intro">
+<p class="eyebrow">LEAPMOTOR　 /　精修版 · 20 张渲染图</p>
+<h1>零跑 <b>A10</b></h1><p class="trim">2026 款 · 505 激光雷达版</p>
+<p class="colors"><span>橡果棕车漆</span><span>燕麦灰内饰</span></p>
+<a class="cta" href="index.html">进入 3D 看车 <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 10H18M11 3L18 10L11 17"/></svg></a>
+<p class="info">拖动环视 · 六色切换 · 五门独立开合</p>
+<a class="compare" href="对照.html">对照同款实拍与初版模型　→</a>
+</div>
+<figure><button class="preview" aria-label="放大前侧视图"><img src="model.png" alt="橡果棕零跑 A10 左前方视角" fetchpriority="high"></button><figcaption class="label">左前视角 · 车顶激光雷达<small>01 / 20</small></figcaption></figure>
+</div>
+</main>
+<footer id="files">
+<div class="flex"><h2>模型文件</h2><div class="footlinks"><a href="对照.html">实拍与版本对照 →</a><a download href="model.glb">GLB 动画模型 ↓</a><a download href="model.blend">Blender 工程 ↓</a><a href="验收.md">验收记录 ↗</a></div></div>
+<p>以上均为模型渲染图。车漆、内饰纹理及开合角度根据公开实拍估算，实车颜色会随光线变化。</p>
+</footer>
+<dialog aria-labelledby="title">
+<div class="flex"><span id="title"></span><div class="flex"><a id="original" target="_blank" rel="noopener">原图 ↗</a><button aria-label="关闭大图" id="close" autofocus>×</button></div></div>
+<img id="large" alt="" draggable="false">
+<div class="zoomnav"><button id="prev" aria-label="上一张">←</button><span id="number" aria-live="polite"></span><button id="next" aria-label="下一张">→</button></div>
+</dialog>
+<script>
+const chapters=[
+ ['outside','外观','EXTERIOR',[
+   ['threequarter','暖光左前 · 前灯与轮拱'],
+   ['side','正侧视图 · 轴距 2,605 mm'],
+   ['aft','暖光左后 · 车尾轮廓'],
+   ['rear','左后视角 · 侧窗与尾门']
+ ]],
+ ['cabin','座舱','INTERIOR',[
+   ['cockpit','驾驶舱 · 仪表与中控屏'],
+   ['console','方向盘与中控台'],
+   ['seat','副驾靠背 · 打孔与接缝'],
+   ['driver','主驾门开启 · 前排侧视'],
+   ['seatback','左后门开启 · 后排侧视'],
+   ['row2','后排 · 三座布局']
+ ]],
+ ['trim','门板与窗控','DOOR TRIM',[
+   ['cards','前后门板 · 分色与扶手'],
+   ['switch','主驾门 · 四窗按键']
+ ]],
+ ['doors','开合与空间','ACCESS',[
+   ['open','左后视角 · 五门全开'],
+   ['top','移除车顶 · 俯视两排座椅'],
+   ['boot','尾门开启 · 行李厢与门槛']
+ ]],
+ ['details','车身细节','DETAILS',[
+   ['optic','前灯光组'],
+   ['tail','尾灯与尾门接缝'],
+   ['handle','门把手与门缝'],
+   ['rim','18 英寸轮毂']
+ ]]
+];
+const el=s=>document.querySelector(s), pad=n=>String(n).padStart(2,'0');
+let count=1;
+for(const [id,title,en,shots] of chapters){
+ const section=document.createElement('section');section.id=id;
+ section.innerHTML='<h2>'+title+'<small>'+en+'</small></h2><div class="grid" style="--cols:'+(shots.length===6?3:shots.length)+'">'+shots.map(([src,label])=>'<figure><button class="preview" aria-label="放大'+label+'"><img src="views/'+src+'.png" alt="'+label+'"></button><figcaption class="label">'+label+'<small>'+pad(++count)+' / 20</small></figcaption></figure>').join('')+'</div>';
+ el('main').append(section);
+}
+const photos=[...document.querySelectorAll('.preview')],d=el('dialog'), large=el('#large');
+let i=0,start;
+function show(index){
+ i=(index+photos.length)%photos.length;
+ const pic=photos[i].querySelector('img');
+ large.src=pic.src;large.alt=pic.alt;
+ el('#original').href=pic.src;el('#title').textContent=photos[i].nextElementSibling.firstChild.textContent;
+ el('#number').textContent=pad(i+1)+' / '+photos.length;
+ if(!d.open)d.showModal();
+}
+photos.forEach((b,n)=>b.onclick=()=>show(n));
+el('#close').onclick=()=>d.close();
+el('#prev').onclick=()=>show(i-1);el('#next').onclick=()=>show(i+1);
+d.onkeydown=e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)};
+large.ontouchstart=e=>start=e.touches.length===1?e.touches[0]:null;
+large.ontouchend=e=>{if(!start||e.touches.length)return;const p=e.changedTouches[0],dx=p.clientX-start.clientX;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(p.clientY-start.clientY)*1.5)show(i-Math.sign(dx));start=null};
+</script>
+</body></html>

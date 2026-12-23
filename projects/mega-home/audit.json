@@ -1,0 +1,409 @@
+{
+  "pass": true,
+  "errors": [],
+  "warnings": [
+    "后排连座使用整体网格，需人工确认第 3 排为 3 座"
+  ],
+  "scope": "仅检查导出模型的结构、尺寸和动作采样。技术通过不代表外观已核准，也不代表具有制造精度。",
+  "manualReview": [
+    "对照同年款照片，核实轮廓、门缝、把手开孔、滑轨、门板纹理、座位数和内饰细节。",
+    "逐门检查门框、车身、密封件和相邻门的穿插，检查全开与中途反向。离散采样不能证明无碰撞。",
+    "实看车漆反射、玻璃通透度与贴图清晰度，复核去顶和驾驶舱机位。脚本不解码贴图或评价画质。"
+  ],
+  "name": "理想 MEGA Home 2026 款",
+  "stage": "reference",
+  "bytes": 78448392,
+  "sha256": "b8fab1cea6f2b4fc51e8f016f32c7b13493fe886dc30cb80a7e72ad1cb9cfbb6",
+  "validator": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "messages": [],
+    "truncated": false
+  },
+  "geometry": {
+    "meshes": 1485,
+    "triangles": 1878661,
+    "triangleCountBasis": "按场景中实际出现次数累计，包含共享网格的每个实例",
+    "meshesWithoutNormals": 0,
+    "closedMinMm": [
+      -2677.5,
+      0,
+      -1178.5
+    ],
+    "closedMaxMm": [
+      2677.5,
+      1850,
+      1178.5
+    ],
+    "fullWidthMm": 2357.1,
+    "widthWithSideSensorsMm": 1989.8,
+    "groundMm": 0
+  },
+  "dimensions": {
+    "targetMm": [
+      5355,
+      1965,
+      1850,
+      3300
+    ],
+    "measuredMm": [
+      5355,
+      1962.7,
+      1850,
+      3300
+    ],
+    "order": [
+      "长",
+      "车身宽",
+      "离地总高",
+      "轴距"
+    ],
+    "method": "关门姿态，以米为单位读取世界坐标。车身排除轮组、命名含 Mirror 的镜体和有标记的侧摄像头组件。轴距取前后轮心组 X 坐标差。",
+    "thresholds": "展示项目复核阈值，长宽高偏差超过 1% 提示、3% 报错，轴距偏差超过 5 mm 提示、20 mm 报错。",
+    "tracksMm": [
+      1703,
+      1730
+    ],
+    "frontOverhangMm": 900
+  },
+  "wheels": {
+    "FL": {
+      "node": "Front left",
+      "centerMm": [
+        -1777.5,
+        375.6,
+        851.5
+      ],
+      "dimensionsMm": [
+        751.2,
+        751.2,
+        245
+      ],
+      "groundMm": 0
+    },
+    "FR": {
+      "node": "Front right",
+      "centerMm": [
+        -1777.5,
+        375.6,
+        -851.5
+      ],
+      "dimensionsMm": [
+        751.2,
+        751.2,
+        245
+      ],
+      "groundMm": 0
+    },
+    "RL": {
+      "node": "Rear left",
+      "centerMm": [
+        1522.5,
+        375.6,
+        865
+      ],
+      "dimensionsMm": [
+        751.2,
+        751.2,
+        245
+      ],
+      "groundMm": 0
+    },
+    "RR": {
+      "node": "Rear right",
+      "centerMm": [
+        1522.5,
+        375.6,
+        -865
+      ],
+      "dimensionsMm": [
+        751.2,
+        751.2,
+        245
+      ],
+      "groundMm": 0
+    }
+  },
+  "seating": {
+    "target": [
+      2,
+      2,
+      3
+    ],
+    "nodes": [
+      {
+        "name": "FrontSeatL",
+        "row": 1,
+        "side": "L",
+        "centerMm": [
+          -687.3,
+          975.8,
+          442.1
+        ]
+      },
+      {
+        "name": "CaptainL",
+        "row": 2,
+        "side": "L",
+        "centerMm": [
+          481.8,
+          985.1,
+          429
+        ]
+      },
+      {
+        "name": "FrontSeatR",
+        "row": 1,
+        "side": "R",
+        "centerMm": [
+          -687.3,
+          975.8,
+          -441.9
+        ]
+      },
+      {
+        "name": "CaptainR",
+        "row": 2,
+        "side": "R",
+        "centerMm": [
+          481.8,
+          985.1,
+          -429
+        ]
+      },
+      {
+        "name": "RearBench",
+        "row": 3,
+        "side": "bench",
+        "centerMm": [
+          1598.1,
+          953.7,
+          0
+        ]
+      }
+    ]
+  },
+  "materials": {
+    "used": 94,
+    "images": 20,
+    "normalMapped": 29,
+    "paint": [
+      "Paint • Silver",
+      "Paint inset • Silver"
+    ],
+    "transparentGlass": [
+      "Window Front",
+      "Window Rear",
+      "Window Roof"
+    ]
+  },
+  "motion": {
+    "DoorFL": {
+      "clip": "Open_DoorFL",
+      "seconds": 1.52,
+      "rotationDeg": 65,
+      "sampleFractions": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "centerDisplacementMm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -10.4,
+          0,
+          102.9
+        ],
+        [
+          -95.4,
+          0,
+          312.6
+        ],
+        [
+          -253.6,
+          0,
+          474.4
+        ],
+        [
+          -343.7,
+          0,
+          525.1
+        ]
+      ],
+      "reverseMatrixError": 0,
+      "closedMatrixError": 0
+    },
+    "DoorFR": {
+      "clip": "Open_DoorFR",
+      "seconds": 1.52,
+      "rotationDeg": 65,
+      "sampleFractions": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "centerDisplacementMm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -10.4,
+          0,
+          -102.9
+        ],
+        [
+          -95.4,
+          0,
+          -312.6
+        ],
+        [
+          -253.6,
+          0,
+          -474.4
+        ],
+        [
+          -343.7,
+          0,
+          -525.1
+        ]
+      ],
+      "reverseMatrixError": 0,
+      "closedMatrixError": 0
+    },
+    "SlideL": {
+      "clip": "Open_SlideL",
+      "seconds": 2.22,
+      "rotationDeg": 0,
+      "sampleFractions": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "centerDisplacementMm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          91.4,
+          0,
+          191.5
+        ],
+        [
+          442.8,
+          0,
+          202
+        ],
+        [
+          833.3,
+          0,
+          202
+        ],
+        [
+          1018,
+          0,
+          202
+        ]
+      ],
+      "reverseMatrixError": 0,
+      "closedMatrixError": 0
+    },
+    "SlideR": {
+      "clip": "Open_SlideR",
+      "seconds": 2.22,
+      "rotationDeg": 0,
+      "sampleFractions": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "centerDisplacementMm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          91.4,
+          0,
+          -191.5
+        ],
+        [
+          442.8,
+          0,
+          -202
+        ],
+        [
+          833.3,
+          0,
+          -202
+        ],
+        [
+          1018,
+          0,
+          -202
+        ]
+      ],
+      "reverseMatrixError": 0,
+      "closedMatrixError": 0
+    },
+    "Liftgate": {
+      "clip": "Open_Liftgate",
+      "seconds": 2.48,
+      "rotationDeg": 98,
+      "sampleFractions": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "centerDisplacementMm": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          131.1,
+          32.5,
+          0
+        ],
+        [
+          361.2,
+          215.2,
+          0
+        ],
+        [
+          451.4,
+          494.8,
+          0
+        ],
+        [
+          435.8,
+          629,
+          0
+        ]
+      ],
+      "reverseMatrixError": 0,
+      "closedMatrixError": 0
+    }
+  }
+}

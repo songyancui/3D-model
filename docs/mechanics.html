@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>零跑 A10 建模原理 · 车身标定与尾门联动</title>
+<style>
+:root {
+  --foreground: #192823;
+  --background: #fff;
+  --accent: #075e50;
+  --muted: #52635e;
+  --divider: #dbe2de;
+  font: 16px/1.7 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--foreground);
+  background: #f5f6f3;
+}
+* { box-sizing: border-box }
+body { max-width: 910px; margin: 0 auto; padding: 24px clamp(12px, 4vw, 36px) 48px }
+nav { display: flex; justify-content: space-between; font-size: 14px }
+a { text-decoration: none; color: var(--accent) }
+a:hover { text-decoration: underline; text-underline-offset: 4px }
+:focus-visible { outline: 3px solid #b44918; outline-offset: 4px }
+header { margin: clamp(24px, 5vw, 52px) 0 22px }
+header p { color: var(--accent); font-weight: 600; margin: 0 0 4px }
+h1 { font-size: clamp(24px, 4vw, 36px); line-height: 1.4; margin: 0 }
+article { background: var(--background); border: 1px solid var(--divider); padding: clamp(18px, 3.6vw, 32px); border-radius: 18px }
+.viz-controls { display: flex; gap: 4px; padding: 4px; background: #edf2ef; border-radius: 12px; justify-self: center }
+.btn { cursor: pointer; font: inherit; font-size: 15px; color: var(--muted); background: none; border: none; padding: 9px 18px; border-radius: 9px }
+.btn:hover { background: #dae9e3 }
+.btn[aria-pressed=true] { background: var(--accent); color: white }
+.text-small { font-size: 14px; color: var(--muted) }
+.tabular-nums { font-size: 15px; font-variant-numeric: tabular-nums }
+.form-range { width: 100%; margin: 4px 0 0; height: 32px; cursor: pointer; accent-color: var(--accent) }
+section { margin-top: 10px; padding-top: 20px; border-top: 1px solid var(--divider) }
+h2 { font-size: 18px; margin: 0 }
+section p { font-size: 15px; margin: 8px 0 0; color: var(--muted) }
+.formula { white-space: nowrap }
+footer { margin-top: 18px; font-size: 13px; color: var(--muted) }
+@media (max-width: 420px) {
+  article { margin-inline: -8px; padding: 18px 12px }
+  .btn { font-size: 14px }
+}
+
+#lp-a10-cut{
+  --line:color-mix(in srgb,var(--foreground) 61%,var(--background));
+  --soft:color-mix(in srgb,var(--foreground) 23%,var(--background));
+  --sheet:color-mix(in srgb,var(--foreground) 5%,var(--background));
+  --glass:color-mix(in srgb,var(--foreground) 10%,var(--background));
+  --one:#075e50;
+  --two:#b44918;
+  --wash:color-mix(in srgb,var(--one) 10%,var(--background));
+  display:grid;gap:10px;min-width:0;grid-template-columns:minmax(0,1fr)
+}
+#lp-a10-cut .diagram{display:block;width:100%;min-width:0;overflow:hidden}
+#lp-a10-cut .diagram :is(path,line,circle,rect,polyline){stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+#lp-a10-cut .diagram text{fill:var(--foreground);font-size:13px;font-weight:500}
+#lp-a10-cut .skin{stroke:var(--line);fill:var(--sheet);stroke-width:1.1}
+#lp-a10-cut .rim{stroke:var(--line);fill:var(--background);stroke-width:1}
+#lp-a10-cut .pane{stroke:var(--line);fill:var(--glass);stroke-width:1}
+#lp-a10-cut .lightline{stroke:var(--soft);fill:none;stroke-width:1}
+#lp-a10-cut .cutline{stroke:var(--one);fill:none;stroke-width:2}
+#lp-a10-cut .keys {display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px}
+#lp-a10-cut .keys span{display:flex;align-items:center;gap:7px}
+#lp-a10-cut .keys i{display:inline-block;width:16px;height:0;border-top:2px solid var(--one)}
+#lp-a10-cut .keys .spot{border:2px solid var(--two);border-radius:50%;height:8px;width:8px;background:var(--background)}
+#lp-a10-cut .keys .rod{border-top:4px solid var(--two)}
+#lp-a10-cut .numbers{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 14px}
+#lp-a10-cut [hidden]{display:none}
+</style>
+</head>
+<body>
+<nav aria-label="项目导航">
+  <a href="../index.html">← 汽车模型库</a>
+  <a href="../projects/a10-v2/index.html">进入 3D 看车 →</a>
+</nav>
+<main>
+<header>
+  <p>零跑 A10 · 建模原理</p>
+  <h1>车身标定与尾门联动</h1>
+</header>
+<article>
+<noscript>请启用 JavaScript 查看交互示意图。</noscript>
+<div id="lp-a10-cut" lang="zh">
+
+<div class="viz-controls" role="group" aria-label="示意图视角">
+  <button type="button" class="btn" aria-pressed="true" id="lp-a10-body">车身标定</button>
+  <button type="button" class="btn" aria-pressed="false" id="lp-a10-lid">尾门联动</button>
+</div>
+<svg class="diagram" role="img" aria-label="零跑 A10 左侧投影示意"></svg>
+<div id="lp-a10-seamkey" class="keys text-small">
+ <span><i></i>模型分缝中心线</span>
+ <span><i class="spot"></i>实拍标记点</span>
+ <span>左侧投影示意</span>
+</div>
+<div id="lp-a10-control" hidden>
+ <div class="keys text-small"><span><i></i>尾门及后风挡</span><span><i class="rod"></i>单侧撑杆</span></div>
+ <div class="numbers tabular-nums" style="margin-top:12px">
+   <label class="form-label" for="lp-a10-progress">尾门开合进度 <output id="lp-a10-percent">50%</output></label>
+   <span id="lp-a10-readout" aria-live="polite"></span>
+ </div>
+ <input class="form-range" id="lp-a10-progress" type="range" min="0" max="60" step="1" value="30" aria-label="尾门开合进度">
+</div>
+<section id="lp-a10-calibration">
+  <h2>怎样把照片上的门缝对到模型上？</h2>
+  <p>先在侧面照片上标出前后轮中心。两点相距约 529 像素，对应模型轴距 2,605 毫米。以两点的连线校正倾斜后，每像素约合 4.92 毫米。</p>
+  <p>把照片上的门缝标记点换算到模型坐标，与三条分缝中心线叠在一起，就能检查门缝的走向。照片有透视偏差，这个方法无法精确测量缝隙宽度。</p>
+</section>
+<section id="lp-a10-motion" hidden>
+  <h2>尾门打开时，撑杆为什么先缩后伸？</h2>
+  <p>拖动滑块，观察撑杆两端的距离。车身上的一端固定，另一端跟着尾门绕铰链画弧。活动端先靠近固定端，再逐渐远离。</p>
+  <p>模型把开合进度分成 60 等份。进度为 <var>u</var> 时，开角为 <span class="formula">93° × <var>u</var>² × (3 − 2<var>u</var>)</span>，让起步和停止都更缓和。图中间距由两个支点的坐标算出，仅演示运动关系，未模拟撑杆受力。</p>
+</section>
+<script>
+(()=>{
+const root=document.getElementById('lp-a10-cut');
+const get=id=>root.querySelector('#lp-a10-'+id);
+const svg=root.querySelector('svg'),bar=get('progress'),body=get('body'),lid=get('lid');
+const NS='http://www.w3.org/2000/svg';
+const cuts=[
+ '-865,266 -868,300 -873,350 -879,400 -884,450 -889,500 -895,550 -901,600 -910,650 -917,700 -923,750 -924,800 -923,850 -920,900 -915,950 -906,1000 -884,1050 -853,1100 -836,1124',
+ '134,266 133,300 133,350 132,400 131,450 130,500 129,550 129,600 128,650 128,700 129,750 130,800 133,850 136,900 140,950 146,1000 154,1050 165,1100 176,1150 178,1161',
+ '1178,803 1190,850 1202,900 1213,950 1222,1000 1221,1050 1206,1100 1182,1150 1162,1186'
+];
+const markers=[[353,517],[348,471],[340,412],[342,379],[347,361],[355,348],[555,514],[554,461],[554,404],[557,367],[564,336],[762,424],[770,398],[776,365],[772,347],[765,332]];
+const ratio=2605/(529*529+4);
+const car='M-2135 345 Q-2130 236 -1998 204 L-1758 204 L-1758 336 A393 393 0 0 0 -972 336 V193 H847 V336 A393 393 0 0 0 1633 336 V201 H2035 Q2135 210 2135 356 L2118 590 L2066 716 L2051 1082 Q2048 1130 1985 1175 L1601 1541 Q1505 1592 1010 1606 Q406 1620 -130 1593 Q-295 1582 -455 1484 Q-721 1305 -925 1120 Q-1510 1110 -1950 1012 Q-2100 976 -2120 845 Z';
+const hatch='M1541 1605 Q1762 1591 1859 1550 L1844 1517 L1770 1514 Q1871 1330 2015 1156 L2055 1083 L2069 771 Q2076 687 2003 677 L1925 678 L1897 1084 L1600 1489 L1541 1543 Z';
+let zoom=false,step=30;
+function add(parent,tag,attrs){
+ const n=document.createElementNS(NS,tag);
+ for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);
+ parent.append(n);return n;
+}
+function draw(){
+ const w=Math.floor(root.getBoundingClientRect().width); if(w<1)return;
+ const compact=w<440;
+ const scale=zoom?Math.min((w-30)/2150,.245):(w-26)/4270;
+ const h=zoom?Math.ceil(scale*1420+52):Math.ceil(scale*1640+65);
+ svg.setAttribute('viewBox','0 0 '+w+' '+h);svg.setAttribute('height',h);svg.replaceChildren();
+ const X=x=>w/2+(x-(zoom?1670:0))*scale;
+ const Y=y=>(zoom?31:11)+((zoom?2165:1640)-y)*scale;
+ const g=add(svg,'g',{transform:'translate('+X(0)+' '+Y(0)+') scale('+scale+' '+(-scale)+')'});
+ const path=(p,d,cls='skin',args={})=>add(p,'path',{d,class:cls,...args});
+ const line=(p,x1,y1,x2,y2,stroke='var(--line)',width=1)=>add(p,'line',{x1,y1,x2,y2,stroke,'stroke-width':width});
+ const dot=(p,cx,cy,r,stroke,fill='var(--background)',sw=1.5)=>add(p,'circle',{cx,cy,r,stroke,fill,'stroke-width':sw});
+ const label=(x,y,s,anchor='middle')=>{const a=add(svg,'text',{x,y,'text-anchor':anchor});a.textContent=s;return a};
+ const field=add(g,'g',{});
+ if(!zoom){
+   svg.setAttribute('aria-label','侧视示意图。两轮中心相距 2605 毫米，实拍标记点与三条车门分缝中心线叠加。');
+   line(g,-2115,0,2115,0,'var(--soft)');
+   path(field,car);
+   path(field,'M-449 1484 Q-317 1574 -216 1580 L-190 1618 Q-312 1650 -424 1617 Z','pane');
+   path(field,'M-830 1124 Q-644 1317 -380 1472 Q-286 1531 -95 1542 L169 1546 L139 1160 Z M214 1164 L235 1547 Q644 1556 981 1541 L1134 1185 Z M1177 1186 L1020 1541 L1500 1531 L1872 1194 Z','pane');
+   path(field,'M-2017 949 Q-1880 1042 -1600 1017 L-1672 931 L-2005 875 Z M1700 1084 L2038 1109 L2040 865 L1881 892 L1834 994 L1701 1024 Z','pane');
+   path(field,'M-946 336 L-946 393 Q48 528 835 367 L835 282 L-946 279 Z M-1160 1115 L1937 1195 M1296 1414 H1541 M1350 1344 H1585','lightline');
+   path(field,'M1499 1560 L1804 1559 Q1914 1551 1813 1507 L1671 1500 Z','skin');
+   for(const x of [-1365,1240]){
+     path(field,'M'+(x-468)+' 270V336 a468 468 0 0 0 936 0V270','lightline');
+     dot(g,x,336,336,'var(--line)','var(--glass)',1.15);
+     dot(g,x,336,236,'var(--line)');
+     for(let j=0;j<5;j++){
+       const spoke=add(g,'g',{transform:'translate('+x+' 336) rotate('+(72*j)+')'});
+       path(spoke,'M-27 47 L-64 219 L-37 226 L0 124 L37 226 L64 219 L27 47 Z','pane');
+     }
+     dot(g,x,336,57,'var(--line)','var(--background)');
+   }
+   for(const [x,y] of [[-79,963],[954,994]])add(g,'rect',{x:x-107,y:y-28,width:214,height:56,rx:23,class:'pane'});
+   cuts.forEach(points=>add(g,'polyline',{points,class:'cutline'}));
+   for(const [u,v] of markers){
+     const x=(529*(u-251)-2*(v-507))*ratio-1365,y=(-2*(u-251)-529*(v-573))*ratio;
+     dot(svg,X(x),Y(y),compact?2.15:3.1,'var(--two)','var(--background)',1.7);
+   }
+   const y=h-17,x0=X(-1365),x1=X(1240),mid=(x0+x1)/2;
+   for(const x of [x0,x1]){
+     line(svg,x,Y(336),x,y+5,'var(--line)').setAttribute('stroke-dasharray','3 3');
+     dot(svg,x,Y(336),2,'var(--foreground)','var(--foreground)',1);
+   }
+   line(svg,x0,y,mid-53,y);line(svg,mid+53,y,x1,y);
+   for(const [x,d] of [[x0,1],[x1,-1]]){line(svg,x,y,x+6*d,y-3);line(svg,x,y,x+6*d,y+3)}
+   label(mid,y+4,'轴距 2,605 mm');
+ }else{
+   const f=step/60,angle=93*f*f*(3-2*f),theta=angle*Math.PI/180;
+   const sx=1859,sy=1041,tx=1557+84*Math.cos(theta)+211*Math.sin(theta),ty=1601+84*Math.sin(theta)-211*Math.cos(theta);
+   const distance=Math.hypot(tx-sx,ty-sy),k=344/distance;
+   path(field,'M675 1609 Q1180 1609 1557 1601 L1560 1515 L1870 1107 L1920 697 L680 703','skin');
+   path(field,'M712 1544 L990 1542 L1137 1182 L711 1179 Z M1043 1540 L1487 1530 L1744 1188 L1195 1188 Z','pane');
+   path(field,'M750 897 Q811 791 938 785 L1089 789 L1128 1087 Q1128 1140 1077 1140 H1030 L987 956 Z M1031 1140 L1033 1201 L1110 1201 L1110 1140 M1160 740 H1893','lightline');
+   path(field,'M1128 749 Q1300 827 1466 740 M1560 1515 L1655 1216 M1300 1424 H1511 M1355 1346 H1555','lightline');
+   path(field,hatch,'lightline',{'stroke-dasharray':'4 4'});
+   const door=add(g,'g',{transform:'rotate('+angle+' 1557 1601)'});
+   path(door,hatch,'', {fill:'var(--wash)',stroke:'var(--one)','stroke-width':1.8});
+   path(door,'M1653 1496 L1722 1496 Q1857 1290 1960 1156 L1907 1156 Z M1931 1031 L2022 1025 L2028 743 L1961 738 Z','pane');
+   line(g,1641,1390,1694,1390,'var(--soft)').setAttribute('transform','rotate('+angle+' 1557 1601)');
+   const steps=Array.from({length:32},(_,i)=>i*3*Math.PI/180);
+   const points=steps.map(u=>[1557+84*Math.cos(u)+211*Math.sin(u),1601+84*Math.sin(u)-211*Math.cos(u)].join(',')).join(' ');
+   add(g,'polyline',{points,fill:'none',stroke:'var(--one)','stroke-dasharray':'3 4','stroke-width':1.15});
+   const bx=X(sx),by=Y(sy),mx=X(tx),my=Y(ty),px=X(1557),py=Y(1601);
+   line(svg,bx,by,mx,my,'var(--two)',3);
+   line(svg,bx,by,bx+(mx-bx)*k,by+(my-by)*k,'var(--two)',7);
+   line(svg,bx,by,bx+(mx-bx)*k,by+(my-by)*k,'var(--background)',1);
+   const left=X(690);
+   path(svg,'M'+px+' '+py+' L'+(px-24)+' '+(py-26)+' H'+(left+36),'', {stroke:'var(--line)',fill:'none'});
+   label(left,py-22,'铰链','start');
+   const endx=Math.max(bx+33,X(2190));
+   path(svg,'M'+bx+' '+by+' L'+(bx+20)+' '+(by+20)+' H'+endx,'',{stroke:'var(--line)',fill:'none'});
+   label(endx+6,by+24,'固定端','start');
+   const fixedTop=Math.max(18,Math.min(py-55,32));
+   const tagx=Math.max(mx+14,px+30);
+   path(svg,'M'+mx+' '+my+' L'+tagx+' '+(my-14)+' V'+(fixedTop+9),'',{stroke:'var(--line)',fill:'none','stroke-dasharray':'2 3'});
+   label(tagx,fixedTop,'随门移动的支点');
+   dot(svg,px,py,4.4,'var(--one)','var(--background)',2);
+   dot(svg,mx,my,4.3,'var(--two)','var(--background)',2);
+   dot(svg,bx,by,4.3,'var(--two)','var(--background)',2);
+   get('percent').textContent=Math.round(f*100)+'%';
+   get('readout').textContent='开角 '+angle.toFixed(1)+'°　两端间距 '+distance.toFixed(1)+' mm';
+   svg.setAttribute('aria-label','尾门侧剖示意，虚线为闭合位置与支点轨迹。'+get('readout').textContent);
+   bar.setAttribute('aria-valuetext',get('percent').textContent+'，'+get('readout').textContent);
+ }
+}
+function render(){
+ body.setAttribute('aria-pressed',String(!zoom));lid.setAttribute('aria-pressed',String(zoom));
+ get('control').hidden=!zoom;get('seamkey').hidden=zoom;
+ get('calibration').hidden=zoom;get('motion').hidden=!zoom;
+ bar.value=String(step);draw();
+}
+body.addEventListener('click',()=>{zoom=false;render()});
+lid.addEventListener('click',()=>{zoom=true;render()});
+bar.addEventListener('input',()=>{step=bar.valueAsNumber;draw()});
+render();
+let lastWidth=0;
+new ResizeObserver(([e])=>{if(e.contentRect.width!==lastWidth){lastWidth=e.contentRect.width;draw()}}).observe(root);
+})();
+</script>
+</div>
+</article>
+</main>
+<footer>非官方建模示意，尺寸和开角均为本项目的模型参数。</footer>
+</body>
+</html>

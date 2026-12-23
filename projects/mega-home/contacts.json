@@ -1,0 +1,4685 @@
+{
+  "scope": "离散姿态下，Cabin 内部件与各活动总成的三角面交线。仅含归入 Cabin 的门框和密封条，未检查门与门、轮拱和其他固定车身件。安装搭接需人工判断，离散无交线不证明连续无干涉。",
+  "sha256": "b8fab1cea6f2b4fc51e8f016f32c7b13493fe886dc30cb80a7e72ad1cb9cfbb6",
+  "cabinMeshes": 379,
+  "movingMeshes": {
+    "DoorFL": 136,
+    "DoorFR": 119,
+    "SlideL": 106,
+    "SlideR": 106,
+    "Liftgate": 98
+  },
+  "frames": [
+    0,
+    7,
+    15,
+    22,
+    34,
+    61,
+    84
+  ],
+  "contacts": [
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Door main skin",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 150
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Door main skin.001",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 37
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Door main skin.002",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 127
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Hem corner return",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 23
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Hem corner return",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 19
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Hem corner return",
+      "cabinPart": "Hinge leaf.001",
+      "trianglePairs": 20
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Hem corner return.001",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 5
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Hem corner return.001",
+      "cabinPart": "Step well",
+      "trianglePairs": 19
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 22
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 44
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket",
+      "cabinPart": "Hinge leaf.001",
+      "trianglePairs": 62
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket.001",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 16
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket.001",
+      "cabinPart": "Step well",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket.001",
+      "cabinPart": "Striker",
+      "trianglePairs": 34
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Painted bottom return",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 13
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Pressed door hem",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 41
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Pressed door hem",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 22
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Pressed door hem",
+      "cabinPart": "Hinge leaf.001",
+      "trianglePairs": 15
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Pressed door hem.001",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 52
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Pressed door hem.001",
+      "cabinPart": "Step well",
+      "trianglePairs": 11
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Sash return",
+      "cabinPart": "Door weatherstrip",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Sash return.001",
+      "cabinPart": "Door weatherstrip.001",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Cap return.001",
+      "cabinPart": "Jamb bulb seal.002",
+      "trianglePairs": 43
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Courtesy marker",
+      "cabinPart": "Jamb bulb seal.002",
+      "trianglePairs": 12
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 97
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 31
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Hinge leaf.001",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Step well",
+      "trianglePairs": 186
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner carrier • roll",
+      "cabinPart": "Jamb bulb seal.002",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 16
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 42
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal",
+      "cabinPart": "Hinge leaf.001",
+      "trianglePairs": 70
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal",
+      "cabinPart": "Step well",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal.001",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal.001",
+      "cabinPart": "Step well",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal.001",
+      "cabinPart": "Striker",
+      "trianglePairs": 37
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell",
+      "cabinPart": "Carpet edge",
+      "trianglePairs": 94
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Carpet edge",
+      "trianglePairs": 108
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Step well",
+      "trianglePairs": 75
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Traction rail.002",
+      "trianglePairs": 182
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Traction rail.003",
+      "trianglePairs": 184
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Traction rail.004",
+      "trianglePairs": 184
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Traction rail.005",
+      "trianglePairs": 184
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Upper pad",
+      "cabinPart": "Jamb bulb seal.002",
+      "trianglePairs": 19
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Upper pad",
+      "cabinPart": "Rebate.002",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Window ledge",
+      "cabinPart": "Jamb bulb seal.002",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFL",
+      "movingPart": "Window ledge",
+      "cabinPart": "Rebate.002",
+      "trianglePairs": 5
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Door main skin.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 149
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Door main skin.004",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 38
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Door main skin.005",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 128
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Hem corner return.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 21
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Hem corner return.002",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 20
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Hem corner return.002",
+      "cabinPart": "Hinge leaf.003",
+      "trianglePairs": 17
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Hem corner return.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 5
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Hem corner return.003",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 19
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 22
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.002",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 42
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.002",
+      "cabinPart": "Hinge leaf.003",
+      "trianglePairs": 62
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.003",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.003",
+      "cabinPart": "Striker.002",
+      "trianglePairs": 36
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Painted bottom return.001",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 13
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Pressed door hem.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 40
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Pressed door hem.002",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 21
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Pressed door hem.002",
+      "cabinPart": "Hinge leaf.003",
+      "trianglePairs": 16
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Pressed door hem.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 51
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Pressed door hem.003",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 11
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Sash return.002",
+      "cabinPart": "Door weatherstrip.002",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Sash return.003",
+      "cabinPart": "Door weatherstrip.003",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Cap return.003",
+      "cabinPart": "Jamb bulb seal.008",
+      "trianglePairs": 43
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Courtesy marker.001",
+      "cabinPart": "Jamb bulb seal.008",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 95
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 29
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Hinge leaf.003",
+      "trianglePairs": 25
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 188
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner carrier • roll.001",
+      "cabinPart": "Jamb bulb seal.008",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 16
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.002",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 42
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.002",
+      "cabinPart": "Hinge leaf.003",
+      "trianglePairs": 72
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.002",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 16
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.003",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.003",
+      "cabinPart": "Striker.002",
+      "trianglePairs": 41
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Carpet edge.002",
+      "trianglePairs": 108
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 75
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Traction rail.014",
+      "trianglePairs": 181
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Traction rail.015",
+      "trianglePairs": 184
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Traction rail.016",
+      "trianglePairs": 184
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Traction rail.017",
+      "trianglePairs": 184
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell.001",
+      "cabinPart": "Carpet edge.002",
+      "trianglePairs": 94
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Upper pad.001",
+      "cabinPart": "Jamb bulb seal.008",
+      "trianglePairs": 21
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Upper pad.001",
+      "cabinPart": "Rebate.008",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Window ledge.001",
+      "cabinPart": "Jamb bulb seal.008",
+      "trianglePairs": 9
+    },
+    {
+      "frame": 0,
+      "assembly": "DoorFR",
+      "movingPart": "Window ledge.001",
+      "cabinPart": "Rebate.008",
+      "trianglePairs": 5
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Door main skin.006",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Door main skin.006",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 62
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Door main skin.007",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 38
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Door main skin.008",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 39
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Hem corner return.004",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 40
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Hem corner return.005",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 5
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Hem corner return.005",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Inner door gasket.005",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 12
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Inner door gasket.005",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Inner door gasket.005",
+      "cabinPart": "Striker.001",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Painted bottom return.002",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 34
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Painted bottom return.002",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 146
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Pressed door hem.004",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 43
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Pressed door hem.005",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 61
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Pressed door hem.005",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 27
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Sash return.004",
+      "cabinPart": "Door weatherstrip.001",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Sash return.005",
+      "cabinPart": "Door weatherstrip.001",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Bass grille • surround • roll",
+      "cabinPart": "Carpet edge.001",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Cap return.004",
+      "cabinPart": "Jamb bulb seal.003",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Bright threshold.001",
+      "trianglePairs": 90
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 41
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Traction rail.009",
+      "trianglePairs": 156
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Traction rail.010",
+      "trianglePairs": 150
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Traction rail.011",
+      "trianglePairs": 148
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Hem and cavity.002",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 20
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Hem and cavity.002",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 99
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Hem and cavity.002",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 171
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Inner seal.005",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 12
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Inner seal.005",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Inner seal.005",
+      "cabinPart": "Striker.001",
+      "trianglePairs": 25
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Inner seal.005",
+      "cabinPart": "Traction rail.011",
+      "trianglePairs": 53
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 40
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 70
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Traction rail.009",
+      "trianglePairs": 88
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Traction rail.010",
+      "trianglePairs": 84
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Traction rail.011",
+      "trianglePairs": 86
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Sliding door shell • roll",
+      "cabinPart": "Inner bead.003",
+      "trianglePairs": 99
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Sliding door shell • roll",
+      "cabinPart": "Jamb bulb seal.003",
+      "trianglePairs": 207
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Sliding door shell • roll",
+      "cabinPart": "Rebate.003",
+      "trianglePairs": 78
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Upper pad.002",
+      "cabinPart": "Jamb bulb seal.003",
+      "trianglePairs": 7
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console",
+      "cabinPart": "Belt webbing",
+      "trianglePairs": 3
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console",
+      "cabinPart": "Carpet edge.001",
+      "trianglePairs": 36
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Belt webbing",
+      "trianglePairs": 74
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Carpet edge.001",
+      "trianglePairs": 89
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Inner bead.003",
+      "trianglePairs": 123
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Jamb bulb seal.003",
+      "trianglePairs": 152
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Pillar pad.001",
+      "trianglePairs": 41
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Rebate.003",
+      "trianglePairs": 31
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideL",
+      "movingPart": "Window ledge.002",
+      "cabinPart": "Jamb bulb seal.003",
+      "trianglePairs": 7
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Door main skin.009",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Door main skin.009",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 60
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Door main skin.010",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 36
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Door main skin.011",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 40
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Hem corner return.006",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 42
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Hem corner return.007",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 4
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Hem corner return.007",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Inner door gasket.007",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 15
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Inner door gasket.007",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Inner door gasket.007",
+      "cabinPart": "Striker.003",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Painted bottom return.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 35
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Painted bottom return.003",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 148
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Pressed door hem.006",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 45
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Pressed door hem.007",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 62
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Pressed door hem.007",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Sash return.006",
+      "cabinPart": "Door weatherstrip.003",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Sash return.007",
+      "cabinPart": "Door weatherstrip.003",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Bass grille • surround • roll.001",
+      "cabinPart": "Carpet edge.003",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Cap return.006",
+      "cabinPart": "Jamb bulb seal.009",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Bright threshold.003",
+      "trianglePairs": 90
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 41
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Traction rail.021",
+      "trianglePairs": 156
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Traction rail.022",
+      "trianglePairs": 150
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Traction rail.023",
+      "trianglePairs": 148
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Hem and cavity.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 22
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Hem and cavity.003",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 97
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Hem and cavity.003",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 169
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Inner seal.007",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Inner seal.007",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Inner seal.007",
+      "cabinPart": "Striker.003",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Inner seal.007",
+      "cabinPart": "Traction rail.023",
+      "trianglePairs": 53
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 39
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 67
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Traction rail.021",
+      "trianglePairs": 88
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Traction rail.022",
+      "trianglePairs": 86
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Traction rail.023",
+      "trianglePairs": 84
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Sliding door shell • roll.001",
+      "cabinPart": "Inner bead.009",
+      "trianglePairs": 97
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Sliding door shell • roll.001",
+      "cabinPart": "Jamb bulb seal.009",
+      "trianglePairs": 209
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Sliding door shell • roll.001",
+      "cabinPart": "Rebate.009",
+      "trianglePairs": 78
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Upper pad.003",
+      "cabinPart": "Jamb bulb seal.009",
+      "trianglePairs": 5
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Belt webbing.002",
+      "trianglePairs": 74
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Carpet edge.003",
+      "trianglePairs": 89
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Inner bead.009",
+      "trianglePairs": 123
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Jamb bulb seal.009",
+      "trianglePairs": 154
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Pillar pad.004",
+      "trianglePairs": 41
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Rebate.009",
+      "trianglePairs": 31
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console.001",
+      "cabinPart": "Belt webbing.002",
+      "trianglePairs": 3
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console.001",
+      "cabinPart": "Carpet edge.003",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 0,
+      "assembly": "SlideR",
+      "movingPart": "Window ledge.003",
+      "cabinPart": "Jamb bulb seal.009",
+      "trianglePairs": 5
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return",
+      "cabinPart": "Perimeter seal.001",
+      "trianglePairs": 133
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 59
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return.001",
+      "cabinPart": "Perimeter seal",
+      "trianglePairs": 134
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 59
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch header",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch header",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 25
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill",
+      "cabinPart": "Cargo floor",
+      "trianglePairs": 34
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill",
+      "cabinPart": "Load sill",
+      "trianglePairs": 186
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill",
+      "cabinPart": "Luggage side lip",
+      "trianglePairs": 20
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill",
+      "cabinPart": "Luggage side lip.001",
+      "trianglePairs": 20
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Perimeter seal",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Perimeter seal.001",
+      "trianglePairs": 1
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 13
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.002",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 16
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.002",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner glass rail",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 92
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner glass rail.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 92
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Cargo floor",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Latch keeper",
+      "trianglePairs": 40
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Load sill",
+      "trianglePairs": 162
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Luggage side lip",
+      "trianglePairs": 29
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Luggage side lip.001",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Perimeter seal",
+      "trianglePairs": 130
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Perimeter seal.001",
+      "trianglePairs": 130
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 109
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 109
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.001",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.002",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.003",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.004",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.005",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.037",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.038",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.039",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.040",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.041",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.042",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Stainless trim",
+      "trianglePairs": 298
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate cap",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 11
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate cap",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 11
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate shell",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 128
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate shell",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 127
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate weatherstrip",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 353
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate weatherstrip.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 353
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Tailgate inner border",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 67
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Tailgate inner border.001",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 67
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Folded panel edge.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 131
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Folded panel edge.002",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 131
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate vertical gasket",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 345
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate vertical gasket.001",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 345
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Recessed gate seal.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 54
+    },
+    {
+      "frame": 0,
+      "assembly": "Liftgate",
+      "movingPart": "Recessed gate seal.002",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 54
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Door main skin",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 33
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Hem corner return",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 17
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Hem corner return",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 15
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Hem corner return",
+      "cabinPart": "Hinge leaf.001",
+      "trianglePairs": 20
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Hem corner return.001",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 9
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Hem corner return.001",
+      "cabinPart": "Step well",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 58
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket",
+      "cabinPart": "Hinge leaf.001",
+      "trianglePairs": 58
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket.001",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket.001",
+      "cabinPart": "Step well",
+      "trianglePairs": 53
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Painted bottom return",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 159
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Pressed door hem",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 42
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Pressed door hem",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 22
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Pressed door hem",
+      "cabinPart": "Hinge leaf.001",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Pressed door hem.001",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 55
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Pressed door hem.001",
+      "cabinPart": "Step well",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 95
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Bright threshold",
+      "trianglePairs": 102
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 27
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Hinge leaf.001",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Sill pinstripe",
+      "trianglePairs": 38
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Step well",
+      "trianglePairs": 178
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 16
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 44
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal",
+      "cabinPart": "Hinge leaf.001",
+      "trianglePairs": 60
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal",
+      "cabinPart": "Step well",
+      "trianglePairs": 38
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal.001",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 22
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal.001",
+      "cabinPart": "Step well",
+      "trianglePairs": 48
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell",
+      "cabinPart": "Carpet edge",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Bright threshold",
+      "trianglePairs": 127
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Carpet edge",
+      "trianglePairs": 27
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Jamb bulb seal.002",
+      "trianglePairs": 18
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Step well",
+      "trianglePairs": 110
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Traction rail.002",
+      "trianglePairs": 50
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Traction rail.003",
+      "trianglePairs": 200
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Traction rail.004",
+      "trianglePairs": 186
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Traction rail.005",
+      "trianglePairs": 186
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Upper pad",
+      "cabinPart": "Jamb bulb seal.002",
+      "trianglePairs": 31
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFL",
+      "movingPart": "Upper pad",
+      "cabinPart": "Rebate.002",
+      "trianglePairs": 7
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Door main skin.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 33
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Hem corner return.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 17
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Hem corner return.002",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 15
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Hem corner return.002",
+      "cabinPart": "Hinge leaf.003",
+      "trianglePairs": 17
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Hem corner return.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Hem corner return.003",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 12
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.002",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 58
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.002",
+      "cabinPart": "Hinge leaf.003",
+      "trianglePairs": 58
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.003",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 55
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Painted bottom return.001",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 160
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Pressed door hem.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 41
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Pressed door hem.002",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 21
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Pressed door hem.002",
+      "cabinPart": "Hinge leaf.003",
+      "trianglePairs": 15
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Pressed door hem.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 55
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Pressed door hem.003",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 91
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Bright threshold.002",
+      "trianglePairs": 103
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Hinge leaf.003",
+      "trianglePairs": 25
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Sill pinstripe.002",
+      "trianglePairs": 38
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 181
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 16
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.002",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 46
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.002",
+      "cabinPart": "Hinge leaf.003",
+      "trianglePairs": 63
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.002",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 38
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 22
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.003",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 50
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Bright threshold.002",
+      "trianglePairs": 127
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Carpet edge.002",
+      "trianglePairs": 25
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Jamb bulb seal.008",
+      "trianglePairs": 18
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 113
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Traction rail.014",
+      "trianglePairs": 52
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Traction rail.015",
+      "trianglePairs": 199
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Traction rail.016",
+      "trianglePairs": 186
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Traction rail.017",
+      "trianglePairs": 186
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell.001",
+      "cabinPart": "Carpet edge.002",
+      "trianglePairs": 25
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Upper pad.001",
+      "cabinPart": "Jamb bulb seal.008",
+      "trianglePairs": 31
+    },
+    {
+      "frame": 7,
+      "assembly": "DoorFR",
+      "movingPart": "Upper pad.001",
+      "cabinPart": "Rebate.008",
+      "trianglePairs": 7
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Door main skin.006",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Door main skin.006",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 62
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Door main skin.007",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 38
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Door main skin.008",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 39
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Hem corner return.004",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 40
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Hem corner return.005",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 5
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Hem corner return.005",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Inner door gasket.005",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 12
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Inner door gasket.005",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Inner door gasket.005",
+      "cabinPart": "Striker.001",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Painted bottom return.002",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 34
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Painted bottom return.002",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 146
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Pressed door hem.004",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 43
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Pressed door hem.005",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 61
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Pressed door hem.005",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 27
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Sash return.004",
+      "cabinPart": "Door weatherstrip.001",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Sash return.005",
+      "cabinPart": "Door weatherstrip.001",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Bass grille • surround • roll",
+      "cabinPart": "Carpet edge.001",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Cap return.004",
+      "cabinPart": "Jamb bulb seal.003",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Bright threshold.001",
+      "trianglePairs": 90
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 41
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Traction rail.009",
+      "trianglePairs": 156
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Traction rail.010",
+      "trianglePairs": 150
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Traction rail.011",
+      "trianglePairs": 148
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Hem and cavity.002",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 20
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Hem and cavity.002",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 99
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Hem and cavity.002",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 171
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Inner seal.005",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 12
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Inner seal.005",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Inner seal.005",
+      "cabinPart": "Striker.001",
+      "trianglePairs": 25
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Inner seal.005",
+      "cabinPart": "Traction rail.011",
+      "trianglePairs": 53
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 40
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 70
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Traction rail.009",
+      "trianglePairs": 88
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Traction rail.010",
+      "trianglePairs": 84
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Traction rail.011",
+      "trianglePairs": 86
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Sliding door shell • roll",
+      "cabinPart": "Inner bead.003",
+      "trianglePairs": 99
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Sliding door shell • roll",
+      "cabinPart": "Jamb bulb seal.003",
+      "trianglePairs": 207
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Sliding door shell • roll",
+      "cabinPart": "Rebate.003",
+      "trianglePairs": 78
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Upper pad.002",
+      "cabinPart": "Jamb bulb seal.003",
+      "trianglePairs": 7
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console",
+      "cabinPart": "Belt webbing",
+      "trianglePairs": 3
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console",
+      "cabinPart": "Carpet edge.001",
+      "trianglePairs": 36
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Belt webbing",
+      "trianglePairs": 74
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Carpet edge.001",
+      "trianglePairs": 89
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Inner bead.003",
+      "trianglePairs": 123
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Jamb bulb seal.003",
+      "trianglePairs": 152
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Pillar pad.001",
+      "trianglePairs": 41
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Rebate.003",
+      "trianglePairs": 31
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideL",
+      "movingPart": "Window ledge.002",
+      "cabinPart": "Jamb bulb seal.003",
+      "trianglePairs": 7
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Door main skin.009",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Door main skin.009",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 60
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Door main skin.010",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 36
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Door main skin.011",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 40
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Hem corner return.006",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 42
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Hem corner return.007",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 4
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Hem corner return.007",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Inner door gasket.007",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 15
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Inner door gasket.007",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Inner door gasket.007",
+      "cabinPart": "Striker.003",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Painted bottom return.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 35
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Painted bottom return.003",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 148
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Pressed door hem.006",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 45
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Pressed door hem.007",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 62
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Pressed door hem.007",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Sash return.006",
+      "cabinPart": "Door weatherstrip.003",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Sash return.007",
+      "cabinPart": "Door weatherstrip.003",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Bass grille • surround • roll.001",
+      "cabinPart": "Carpet edge.003",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Cap return.006",
+      "cabinPart": "Jamb bulb seal.009",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Bright threshold.003",
+      "trianglePairs": 90
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 41
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Traction rail.021",
+      "trianglePairs": 156
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Traction rail.022",
+      "trianglePairs": 150
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Traction rail.023",
+      "trianglePairs": 148
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Hem and cavity.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 22
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Hem and cavity.003",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 97
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Hem and cavity.003",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 169
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Inner seal.007",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Inner seal.007",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Inner seal.007",
+      "cabinPart": "Striker.003",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Inner seal.007",
+      "cabinPart": "Traction rail.023",
+      "trianglePairs": 53
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 39
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 67
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Traction rail.021",
+      "trianglePairs": 88
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Traction rail.022",
+      "trianglePairs": 86
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Traction rail.023",
+      "trianglePairs": 84
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Sliding door shell • roll.001",
+      "cabinPart": "Inner bead.009",
+      "trianglePairs": 97
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Sliding door shell • roll.001",
+      "cabinPart": "Jamb bulb seal.009",
+      "trianglePairs": 209
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Sliding door shell • roll.001",
+      "cabinPart": "Rebate.009",
+      "trianglePairs": 78
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Upper pad.003",
+      "cabinPart": "Jamb bulb seal.009",
+      "trianglePairs": 5
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Belt webbing.002",
+      "trianglePairs": 74
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Carpet edge.003",
+      "trianglePairs": 89
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Inner bead.009",
+      "trianglePairs": 123
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Jamb bulb seal.009",
+      "trianglePairs": 154
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Pillar pad.004",
+      "trianglePairs": 41
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Rebate.009",
+      "trianglePairs": 31
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console.001",
+      "cabinPart": "Belt webbing.002",
+      "trianglePairs": 3
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console.001",
+      "cabinPart": "Carpet edge.003",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 7,
+      "assembly": "SlideR",
+      "movingPart": "Window ledge.003",
+      "cabinPart": "Jamb bulb seal.009",
+      "trianglePairs": 5
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return",
+      "cabinPart": "Perimeter seal.001",
+      "trianglePairs": 133
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 59
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return.001",
+      "cabinPart": "Perimeter seal",
+      "trianglePairs": 134
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 59
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch header",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch header",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 25
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill",
+      "cabinPart": "Cargo floor",
+      "trianglePairs": 34
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill",
+      "cabinPart": "Load sill",
+      "trianglePairs": 186
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill",
+      "cabinPart": "Luggage side lip",
+      "trianglePairs": 20
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill",
+      "cabinPart": "Luggage side lip.001",
+      "trianglePairs": 20
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Perimeter seal",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Perimeter seal.001",
+      "trianglePairs": 1
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 13
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.002",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 16
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.002",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner glass rail",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 92
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner glass rail.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 92
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Cargo floor",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Latch keeper",
+      "trianglePairs": 40
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Load sill",
+      "trianglePairs": 162
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Luggage side lip",
+      "trianglePairs": 29
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Luggage side lip.001",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Perimeter seal",
+      "trianglePairs": 130
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Perimeter seal.001",
+      "trianglePairs": 130
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 109
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 109
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.001",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.002",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.003",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.004",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.005",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.037",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.038",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.039",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.040",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.041",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.042",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Stainless trim",
+      "trianglePairs": 298
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate cap",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 11
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate cap",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 11
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate shell",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 128
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate shell",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 127
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate weatherstrip",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 353
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate weatherstrip.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 353
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Tailgate inner border",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 67
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Tailgate inner border.001",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 67
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Folded panel edge.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 131
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Folded panel edge.002",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 131
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate vertical gasket",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 345
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate vertical gasket.001",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 345
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Recessed gate seal.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 54
+    },
+    {
+      "frame": 7,
+      "assembly": "Liftgate",
+      "movingPart": "Recessed gate seal.002",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 54
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Hem corner return",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Hem corner return",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 7
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 12
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket",
+      "cabinPart": "Step well",
+      "trianglePairs": 44
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Painted bottom return",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 51
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Pressed door hem",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 41
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 56
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Bright threshold",
+      "trianglePairs": 51
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 5
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Step well",
+      "trianglePairs": 62
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 22
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal",
+      "cabinPart": "Hinge leaf",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal",
+      "cabinPart": "Step well",
+      "trianglePairs": 55
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Bright threshold",
+      "trianglePairs": 227
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Sill pinstripe",
+      "trianglePairs": 40
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Step well",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFL",
+      "movingPart": "Lower shell • roll",
+      "cabinPart": "Traction rail.005",
+      "trianglePairs": 84
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Hem corner return.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Hem corner return.002",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 7
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.002",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 12
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.002",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 44
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Painted bottom return.001",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 51
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Pressed door hem.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 43
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 57
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Bright threshold.002",
+      "trianglePairs": 51
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 5
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 62
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 22
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.002",
+      "cabinPart": "Hinge leaf.002",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.002",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 57
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Bright threshold.002",
+      "trianglePairs": 226
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Sill pinstripe.002",
+      "trianglePairs": 40
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Step well.002",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 15,
+      "assembly": "DoorFR",
+      "movingPart": "Lower shell • roll.001",
+      "cabinPart": "Traction rail.017",
+      "trianglePairs": 86
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Hem corner return.004",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 36
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Hem corner return.005",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 5
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Hem corner return.005",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 12
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Inner door gasket.005",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 29
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Inner door gasket.005",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 78
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Painted bottom return.002",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 29
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Painted bottom return.002",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 174
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Pressed door hem.004",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 37
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Pressed door hem.005",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 53
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Pressed door hem.005",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 27
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 55
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Bright threshold.001",
+      "trianglePairs": 134
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 94
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Guide roller",
+      "cabinPart": "Traction rail.011",
+      "trianglePairs": 156
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Hem and cavity.002",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 16
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Hem and cavity.002",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 104
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Hem and cavity.002",
+      "cabinPart": "Bright threshold.001",
+      "trianglePairs": 170
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Hem and cavity.002",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 164
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Inner seal.005",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Inner seal.005",
+      "cabinPart": "Bright threshold.001",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Inner seal.005",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 68
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Boarding ramp.001",
+      "trianglePairs": 70
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Bright threshold.001",
+      "trianglePairs": 92
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Step well.001",
+      "trianglePairs": 122
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Sliding carriage",
+      "cabinPart": "Traction rail.011",
+      "trianglePairs": 88
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Sliding door shell • roll",
+      "cabinPart": "Jamb bulb seal.003",
+      "trianglePairs": 139
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Sliding door shell • roll",
+      "cabinPart": "Rebate.003",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Inner bead.003",
+      "trianglePairs": 123
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Jamb bulb seal.003",
+      "trianglePairs": 172
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Pillar pad.001",
+      "trianglePairs": 42
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideL",
+      "movingPart": "Vertical console • roll",
+      "cabinPart": "Rebate.003",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Hem corner return.006",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 36
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Hem corner return.007",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 4
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Hem corner return.007",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Inner door gasket.007",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Inner door gasket.007",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 76
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Painted bottom return.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Painted bottom return.003",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 172
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Pressed door hem.006",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 39
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Pressed door hem.007",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 54
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Pressed door hem.007",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 27
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 55
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Bright threshold.003",
+      "trianglePairs": 134
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 95
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Guide roller.002",
+      "cabinPart": "Traction rail.023",
+      "trianglePairs": 156
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Hem and cavity.003",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 16
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Hem and cavity.003",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 104
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Hem and cavity.003",
+      "cabinPart": "Bright threshold.003",
+      "trianglePairs": 170
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Hem and cavity.003",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 164
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Inner seal.007",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 25
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Inner seal.007",
+      "cabinPart": "Bright threshold.003",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Inner seal.007",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 66
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Boarding ramp.003",
+      "trianglePairs": 76
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Bright threshold.003",
+      "trianglePairs": 92
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Step well.003",
+      "trianglePairs": 121
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Sliding carriage.002",
+      "cabinPart": "Traction rail.023",
+      "trianglePairs": 86
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Sliding door shell • roll.001",
+      "cabinPart": "Jamb bulb seal.009",
+      "trianglePairs": 139
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Sliding door shell • roll.001",
+      "cabinPart": "Rebate.009",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Inner bead.009",
+      "trianglePairs": 123
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Jamb bulb seal.009",
+      "trianglePairs": 172
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Pillar pad.004",
+      "trianglePairs": 42
+    },
+    {
+      "frame": 15,
+      "assembly": "SlideR",
+      "movingPart": "Vertical console • roll.001",
+      "cabinPart": "Rebate.009",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return",
+      "cabinPart": "Perimeter seal.001",
+      "trianglePairs": 133
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 59
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return.001",
+      "cabinPart": "Perimeter seal",
+      "trianglePairs": 134
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 59
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch header",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 24
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch header",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 25
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill",
+      "cabinPart": "Cargo floor",
+      "trianglePairs": 34
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill",
+      "cabinPart": "Load sill",
+      "trianglePairs": 186
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill",
+      "cabinPart": "Luggage side lip",
+      "trianglePairs": 20
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill",
+      "cabinPart": "Luggage side lip.001",
+      "trianglePairs": 20
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Perimeter seal",
+      "trianglePairs": 2
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Perimeter seal.001",
+      "trianglePairs": 1
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 13
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.002",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 16
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.002",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 14
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner glass rail",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 92
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner glass rail.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 92
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Cargo floor",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Latch keeper",
+      "trianglePairs": 40
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Load sill",
+      "trianglePairs": 162
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Luggage side lip",
+      "trianglePairs": 29
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Luggage side lip.001",
+      "trianglePairs": 28
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Perimeter seal",
+      "trianglePairs": 130
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Perimeter seal.001",
+      "trianglePairs": 130
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 109
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 109
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.001",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.002",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.003",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.004",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.005",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.037",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.038",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.039",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.040",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.041",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Sill channel.042",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Stainless trim",
+      "trianglePairs": 298
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate cap",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 11
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate cap",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 11
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate shell",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 128
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate shell",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 127
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate weatherstrip",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 353
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate weatherstrip.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 353
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Tailgate inner border",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 67
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Tailgate inner border.001",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 67
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Folded panel edge.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 131
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Folded panel edge.002",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 131
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate vertical gasket",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 345
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate vertical gasket.001",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 345
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Recessed gate seal.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 54
+    },
+    {
+      "frame": 15,
+      "assembly": "Liftgate",
+      "movingPart": "Recessed gate seal.002",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 54
+    },
+    {
+      "frame": 22,
+      "assembly": "DoorFL",
+      "movingPart": "Hem corner return",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 12
+    },
+    {
+      "frame": 22,
+      "assembly": "DoorFL",
+      "movingPart": "Inner door gasket",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 62
+    },
+    {
+      "frame": 22,
+      "assembly": "DoorFL",
+      "movingPart": "Painted bottom return",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 22,
+      "assembly": "DoorFL",
+      "movingPart": "Pressed door hem",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 51
+    },
+    {
+      "frame": 22,
+      "assembly": "DoorFL",
+      "movingPart": "Hem and cavity",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 32
+    },
+    {
+      "frame": 22,
+      "assembly": "DoorFL",
+      "movingPart": "Inner seal",
+      "cabinPart": "Boarding ramp",
+      "trianglePairs": 63
+    },
+    {
+      "frame": 22,
+      "assembly": "DoorFR",
+      "movingPart": "Hem corner return.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 13
+    },
+    {
+      "frame": 22,
+      "assembly": "DoorFR",
+      "movingPart": "Inner door gasket.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 60
+    },
+    {
+      "frame": 22,
+      "assembly": "DoorFR",
+      "movingPart": "Painted bottom return.001",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 26
+    },
+    {
+      "frame": 22,
+      "assembly": "DoorFR",
+      "movingPart": "Pressed door hem.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 52
+    },
+    {
+      "frame": 22,
+      "assembly": "DoorFR",
+      "movingPart": "Hem and cavity.001",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 33
+    },
+    {
+      "frame": 22,
+      "assembly": "DoorFR",
+      "movingPart": "Inner seal.002",
+      "cabinPart": "Boarding ramp.002",
+      "trianglePairs": 60
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 30
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 7
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.001",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 6
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.002",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 13
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Hatch inner sill.002",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 10
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Inner glass rail",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 88
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Inner glass rail.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 88
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 87
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Inner liftgate",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 86
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate cap",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 13
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate cap",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 13
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate weatherstrip",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 82
+    },
+    {
+      "frame": 22,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate weatherstrip.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 82
+    },
+    {
+      "frame": 34,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 34,
+      "assembly": "Liftgate",
+      "movingPart": "Boot return.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 8
+    },
+    {
+      "frame": 34,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate cap",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 4
+    },
+    {
+      "frame": 34,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate cap",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 4
+    },
+    {
+      "frame": 34,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate weatherstrip",
+      "cabinPart": "Rear opening.001",
+      "trianglePairs": 20
+    },
+    {
+      "frame": 34,
+      "assembly": "Liftgate",
+      "movingPart": "Liftgate weatherstrip.001",
+      "cabinPart": "Rear opening",
+      "trianglePairs": 20
+    }
+  ]
+}

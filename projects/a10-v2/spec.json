@@ -1,0 +1,124 @@
+{
+  "name": "零跑 A10 2026 款 505 激光雷达版",
+  "aliases": [
+    "零跑A10",
+    "A10",
+    "Leapmotor A10",
+    "零跑A10 505激光雷达版"
+  ],
+  "market": "中国大陆",
+  "stage": "showcase",
+  "generator": "parametric",
+  "body": "suv",
+  "steering": "left",
+  "size": [
+    4270,
+    1810,
+    1635,
+    2605
+  ],
+  "tracks": [
+    1525,
+    1525
+  ],
+  "frontOverhang": 770,
+  "tyre": [
+    215,
+    50,
+    18
+  ],
+  "seats": [
+    2,
+    3
+  ],
+  "doors": [
+    "DoorFL",
+    "DoorFR",
+    "DoorRL",
+    "DoorRR",
+    "Liftgate"
+  ],
+  "paint": "#908074",
+  "interior": "#cfcac0",
+  "plate": "A10",
+  "dash": "dual",
+  "quilt": false,
+  "shape": {
+    "belt": 0.69113,
+    "floor": 0.188,
+    "windStart": 0.27,
+    "windEnd": 0.45,
+    "backStart": 0.882,
+    "backEnd": 0.97,
+    "doorCuts": [
+      0.301,
+      0.541,
+      0.774
+    ],
+    "rows": [
+      0.45785,
+      0.66745
+    ],
+    "lamp": "drop",
+    "spokes": 5
+  },
+  "motion": {
+    "DoorFL": {
+      "angle": 65
+    },
+    "DoorFR": {
+      "angle": 65
+    },
+    "DoorRL": {
+      "angle": 63
+    },
+    "DoorRR": {
+      "angle": 63
+    },
+    "Liftgate": {
+      "angle": 93
+    }
+  },
+  "sources": [
+    [
+      "车型及设计",
+      "https://cn.leapmotor.com/A10.html"
+    ],
+    [
+      "实拍及规格",
+      "https://price.pcauto.com.cn/pk/photo/m137704.html"
+    ],
+    [
+      "外观与配色",
+      "https://price.pcauto.com.cn/cars/image/8707114-1-m137704-o1-c532011.html"
+    ],
+    [
+      "座舱",
+      "https://price.pcauto.com.cn/cars/image/8707157-1-m137704-o1-nc540827.html"
+    ],
+    [
+      "尺寸与配置",
+      "https://detail.zol.com.cn/2162/2161701/param.shtml"
+    ]
+  ],
+  "estimates": [
+    "前后悬、门缝、断面和灯具按公开照片近似，未用原厂 CAD。",
+    "车漆和内饰色、纹理、开合角度与行程为视觉估算。",
+    "两侧尾门撑杆的锚点与行程按展示姿态布置，未取得原厂机构图。",
+    "车机图形为静态示意。前后座椅、小桌板和遮阳件不参与开合动画。",
+    "本版按同版棚拍判断饰件位置及反光，不含工厂色板及材质扫描。轮胎色点按照片示意，位置随装配而异。"
+  ],
+  "finish": "橡果棕",
+  "cabinFinish": "燕麦灰",
+  "paintOptions": [
+    "橡果棕",
+    "海苔绿",
+    "莓莓蓝",
+    "星河银",
+    "苔原灰",
+    "摩根粉"
+  ],
+  "engine": "本项目使用车系专用的 engine/vehicle.mjs 和 engine/finish.py。复建见验收.md。",
+  "referenceIndex": "references/photos.json",
+  "revision": "02 · 同款实拍材质与细节修订"
+}

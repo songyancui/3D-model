@@ -1,0 +1,8 @@
+*.glb binary
+*.blend binary
+*.hdr binary
+*.jpg binary
+*.png binary
+projects/*/index.html -text -diff linguist-generated
+projects/*/references/** linguist-generated
+*.json -text

@@ -1,0 +1,17 @@
+{
+  "name":"理想 MEGA Home 2026 款", "aliases":["理想mega","mega","mega home","理想mega home","理想mega home 2026","2026款理想mega home","li auto mega home"],
+  "market":"中国大陆","stage":"reference", "generator":"mega-home", "body":"mpv","steering":"left",
+  "size":[5355,1965,1850,3300],"tracks":[1703,1730],"frontOverhang":900,
+  "seats":[2,2,3],"doors":["DoorFL","DoorFR","SlideL","SlideR","Liftgate"],
+  "paint":"#b5b9bc","interior":"#e1d9cc",
+  "sources":[
+    ["版本和整体造型","https://www.lixiang.com/mega"],
+    ["车长、车宽、车高和轴距，沿用原工程设计基准","https://k.sina.com.cn/article_1912222221_71fa320d02001jbgk.html?from=auto&subch=oauto"],
+    ["侧面比例和门缝","https://p.ampmake.com/lilibrary/158783048749372/3ed4062e-e24e-4c70-a846-ff3270af4645.jpg"],
+    ["门把手","https://img.pcauto.com.cn/images/upload/upc/tx/auto5/2609/03/c9/760059090_1788398760694_1024.jpg"],
+    ["前门板","https://img.pcauto.com.cn/images/upload/upc/tx/auto5/2609/03/c11/760061043_1788398815274_1024.jpg"],
+    ["滑门板","https://img.pcauto.com.cn/images/upload/upc/tx/auto5/2609/03/c11/760060841_1788398819863_1024.jpg"],
+    ["侧后灯与尾门","https://img.pcauto.com.cn/images/upload/upc/tx/auto5/2609/03/c8/760057786_1788398742700_1024.jpg"]
+  ],
+  "estimates":["复用原项目车身和座舱展示模型。前悬、轮距和接缝为工程设定，名义门间距 4.6 mm。","开门角度和行程、纹理、饰板颜色均属视觉近似，未作实车测绘。"]
+}

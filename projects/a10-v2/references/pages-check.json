@@ -1,0 +1,198 @@
+{
+  "offline": true,
+  "sizes": [
+    {
+      "page": "../../车型工作台.html",
+      "w": 320,
+      "h": 568,
+      "width": 320
+    },
+    {
+      "page": "../../车型工作台.html",
+      "w": 390,
+      "h": 844,
+      "width": 390
+    },
+    {
+      "page": "../../车型工作台.html",
+      "w": 768,
+      "h": 1024,
+      "width": 768
+    },
+    {
+      "page": "../../车型工作台.html",
+      "w": 1024,
+      "h": 750,
+      "width": 1024
+    },
+    {
+      "page": "../../车型工作台.html",
+      "w": 1440,
+      "h": 900,
+      "width": 1440
+    },
+    {
+      "page": "图册.html",
+      "w": 320,
+      "h": 568,
+      "width": 320
+    },
+    {
+      "page": "图册.html",
+      "w": 390,
+      "h": 844,
+      "width": 390
+    },
+    {
+      "page": "图册.html",
+      "w": 768,
+      "h": 1024,
+      "width": 768
+    },
+    {
+      "page": "图册.html",
+      "w": 1024,
+      "h": 750,
+      "width": 1024
+    },
+    {
+      "page": "图册.html",
+      "w": 1440,
+      "h": 900,
+      "width": 1440
+    },
+    {
+      "page": "对照.html",
+      "w": 320,
+      "h": 568,
+      "width": 320
+    },
+    {
+      "page": "对照.html",
+      "w": 390,
+      "h": 844,
+      "width": 390
+    },
+    {
+      "page": "对照.html",
+      "w": 768,
+      "h": 1024,
+      "width": 768
+    },
+    {
+      "page": "对照.html",
+      "w": 1024,
+      "h": 750,
+      "width": 1024
+    },
+    {
+      "page": "对照.html",
+      "w": 1440,
+      "h": 900,
+      "width": 1440
+    }
+  ],
+  "errors": [],
+  "files": [
+    [
+      "model.png",
+      1856,
+      1160
+    ],
+    [
+      "views/threequarter.png",
+      1360,
+      850
+    ],
+    [
+      "views/side.png",
+      1440,
+      900
+    ],
+    [
+      "views/aft.png",
+      1360,
+      850
+    ],
+    [
+      "views/rear.png",
+      1380,
+      862
+    ],
+    [
+      "views/cockpit.png",
+      1456,
+      910
+    ],
+    [
+      "views/console.png",
+      1344,
+      840
+    ],
+    [
+      "views/seat.png",
+      1200,
+      750
+    ],
+    [
+      "views/driver.png",
+      1232,
+      770
+    ],
+    [
+      "views/seatback.png",
+      1232,
+      770
+    ],
+    [
+      "views/row2.png",
+      1328,
+      830
+    ],
+    [
+      "views/cards.png",
+      1380,
+      862
+    ],
+    [
+      "views/switch.png",
+      1152,
+      720
+    ],
+    [
+      "views/open.png",
+      1456,
+      910
+    ],
+    [
+      "views/top.png",
+      1296,
+      810
+    ],
+    [
+      "views/boot.png",
+      1152,
+      720
+    ],
+    [
+      "views/optic.png",
+      1120,
+      700
+    ],
+    [
+      "views/tail.png",
+      1120,
+      700
+    ],
+    [
+      "views/handle.png",
+      1152,
+      720
+    ],
+    [
+      "views/rim.png",
+      1120,
+      700
+    ]
+  ]
+}

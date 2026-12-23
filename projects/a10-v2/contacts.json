@@ -1,0 +1,22 @@
+{
+  "scope": "离散姿态下，Cabin 内部件与各活动总成的三角面交线。仅含归入 Cabin 的门框和密封条，未检查门与门、轮拱和其他固定车身件。安装搭接需人工判断，离散无交线不证明连续无干涉。",
+  "sha256": "d011e44de97b08a135976dc5116b7bf0f33ba145edf0f467cbd267ab41eae991",
+  "cabinMeshes": 112,
+  "movingMeshes": {
+    "DoorFL": 179,
+    "DoorFR": 166,
+    "DoorRL": 151,
+    "DoorRR": 151,
+    "Liftgate": 78
+  },
+  "frames": [
+    0,
+    7,
+    15,
+    22,
+    34,
+    61,
+    84
+  ],
+  "contacts": []
+}

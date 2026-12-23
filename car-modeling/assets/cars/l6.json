@@ -1,0 +1,10 @@
+{
+  "name":"理想 L6 2024 款 Pro","aliases":["理想l6","l6","理想l6 pro","li auto l6","2024款理想l6 pro","理想l6 2024"],
+  "market":"中国大陆","stage":"prototype","generator":"parametric","body":"suv","steering":"left",
+  "size":[4925,1960,1735,2920],"tracks":[1696,1704],"tyre":[255,50,20],"frontOverhang":966,
+  "seats":[2,3],"doors":["DoorFL","DoorFR","DoorRL","DoorRR","Liftgate"],
+  "plate":"L6","paint":"#859993","interior":"#cbb9a2","dash":"panoramic","quilt":true,
+  "shape":{"belt":0.597,"floor":0.195,"windStart":0.258,"windEnd":0.406,"backStart":0.785,"backEnd":0.947,"doorCuts":[0.295,0.528,0.78],"rows":[0.46,0.695],"lamp":"bar","spokes":10},
+  "sources":[["2024 款 Pro 尺寸、轴距、车门和轮胎","https://www.autohome.com.cn/config/spec/66437.html"],["前后轮距","https://detail.zol.com.cn/1994/1993802/param.shtml"]],
+  "estimates":["造型初稿，前悬、灯组、座舱、轮辋、内外配色及行程为造型估算。","待按对应配置实拍校正车身断面、门缝、把手及门板纹理。"]
+}

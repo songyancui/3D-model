@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>整车预览</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{width:100%;height:100%;margin:0;overflow:hidden}
+body{
+  --gutter:clamp(24px,4vw,86px);--ink:#20272c;--accent:#126851;--frost:rgba(253,253,250,.82);
+  color:var(--ink);font:14px/1.45 "Helvetica Neue", "PingFang SC","Microsoft Yahei",sans-serif;
+  background:radial-gradient(ellipse at 27% 43%,#fff9,transparent 69%),linear-gradient(#d9dcdf,#c4c9cb 41%,#b9bebf 52%,#c7c9c9 56%,#edece7 78%,#d7d7d4);
+  -webkit-font-smoothing:antialiased;user-select:none;-webkit-user-select:none
+}
+canvas{position:absolute;inset:0;display:block;width:100%;height:100%;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+header,footer{position:absolute;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:18px;left:var(--gutter);right:var(--gutter);pointer-events:none}
+header{top:calc(env(safe-area-inset-top) + 4.7%);align-items:start}
+footer{bottom:calc(env(safe-area-inset-bottom) + 4.8%);align-items:end}
+.identity{min-width:0;align-self:center}
+h1{margin:0;font-weight:550;line-height:1.18;font-size:clamp(22px,2.1vw,40px);letter-spacing:-.032em;word-break:break-word;text-wrap:balance}
+#sub{font-size:12px;color:#4a545a;margin:9px 0 0;letter-spacing:.04em;font-weight:450;font-variant-numeric:tabular-nums}
+#stage{color:#11624e;white-space:nowrap}
+button{appearance:none;border:0;margin:0;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;pointer-events:auto;font:inherit;background:transparent;color:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.actions,nav,#doors,#swatches{display:flex;align-items:center;pointer-events:auto}
+.actions{gap:8px;justify-self:end}
+.icon,nav,#doors{background:var(--frost);box-shadow:0 2px 8px #19253306,0 6px 24px #13253605,inset 0 0 0 1px #fff9;border-radius:40px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.icon{width:44px;height:44px;transition:background .2s,color .2s}
+.icon svg{height:21px;width:21px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65}
+nav,#doors{padding:5px;gap:2px;justify-self:center;grid-column:2;max-width:100%}
+nav button,#doors button{height:36px;font-size:13px;padding:0 clamp(10px,1vw,18px);white-space:nowrap;font-weight:500;letter-spacing:.02em;border-radius:30px;transition:background .2s,color .2s}
+nav i,#doors i{width:1px;height:15px;margin:0 4px;background:#3d474922}
+@media(hover:hover){.icon:hover,nav button:hover,#doors button:hover{background:white}.paint:hover{transform:scale(1.1)}}
+nav button[aria-pressed=true],.icon[aria-pressed=true],#doors #all{background:#232a30;color:white}
+#doors button{gap:8px}
+#doors #all{padding:0 17px}
+#doors #all:hover{background:#424e54}
+[data-door]::before{content:"";display:block;border:1px solid #8a9496;border-radius:50%;width:6px;height:6px}
+[data-door][data-state=open]::before{border-color:#137f63;background:#137f63;box-shadow:0 0 0 3px #23886716}
+[data-door][data-state=moving]::before{border-color:#9c7746;background:#cca76c}
+#color{justify-self:start}
+#tone{margin-bottom:8px;font-size:12px;font-weight:500;letter-spacing:.07em}
+#swatches{gap:8px;margin-left:-4px}
+button.paint{height:33px;width:33px;border-radius:50%;padding:3px;border:1px solid transparent;transition:border-color .2s,transform .2s}
+.paint[aria-pressed=true]{border-color:currentColor}
+.paint i{width:100%;height:100%;border-radius:50%;box-shadow:inset 0 0 0 1px #0002,0 2px 2px #0001;background:linear-gradient(154deg,var(--light),var(--tone) 46%,var(--shade) 70%,var(--tone))}
+#hint{grid-column:3;text-align:right;line-height:1.9;color:#465057;font-size:12px;letter-spacing:.06em;justify-self:end}
+#hint span{font-weight:500}
+.inside #color,.inside #rotate,.inside #light{display:none}
+.inside:before,.detail:before{content:"";position:absolute;inset:0 0 auto;height:24%;background:linear-gradient(#171e2566,transparent);pointer-events:none;z-index:1}
+header,footer{z-index:2}
+.inside .identity,.detail .identity,.inside #sub,.detail #sub,.inside #stage,.detail #stage{color:white;text-shadow:0 1px 8px #13181c9e}
+.detail #color,.detail #hint,.inside #hint{padding:8px 15px;border-radius:16px;background:#19232799;backdrop-filter:blur(15px);color:white}
+#cover{position:absolute;inset:0;display:flex;flex-direction:column;gap:22px;place-content:center;align-items:center;background:radial-gradient(ellipse at 40% 34%,#f6f6f3,#d2d6d5);z-index:5;transition:opacity .36s,visibility .36s;padding:25px;text-align:center}
+#cover.done{opacity:0;pointer-events:none;visibility:hidden}
+#loading{line-height:1.75;font-size:13px;color:#414950;letter-spacing:.06em}
+#cover strong{font-weight:540;letter-spacing:-.035em;font-size:clamp(22px,3vw,50px)}
+#track{height:2px;width:min(64vw,250px);background:#22343c20}
+#progress{display:block;height:100%;width:2%;transition:width .23s;background:var(--accent)}
+#cover.error #track{display:none}
+@media(max-width:1160px){
+ body{--gutter:3vw}header,footer{gap:11px}#hint{display:none}
+ .icon{height:38px;width:38px}.actions{gap:6px}
+ #swatches{gap:4px}button.paint{width:30px;height:30px}
+ nav button,#doors button{padding:0 9px;font-size:12px;height:34px}
+}
+@media(max-width:925px) and (min-height:541px){
+ header{grid-template-columns:1fr auto;top:calc(env(safe-area-inset-top) + 3%);gap:14px}
+ nav{grid-row:2;grid-column:1 / -1}
+ footer{grid-template-columns:1fr;gap:12px;bottom:calc(env(safe-area-inset-bottom) + 3%)}
+ #doors,#color{grid-column:1;justify-self:center}#tone{text-align:center}
+ #swatches{gap:11px;margin:0}
+}
+@media(max-width:620px){
+ body{--gutter:3.5vw}
+ header,footer{row-gap:14px}
+ h1{font-size:19px}#sub{font-size:11px;margin-top:5px}
+ button.icon{width:35px;height:35px}
+ .icon svg{height:18px;width:18px}
+ .actions{gap:4px}#full{display:none}
+ #swatches{gap:10px}button.paint{width:34px;height:34px}
+ nav,#doors{gap:0;width:min(93vw,490px);padding:4px}
+ nav button,#doors button,#doors #all{font-size:clamp(10px,3.02vw,13px);flex:1 auto;padding:0 1px}
+ #doors [data-door]{flex-direction:column-reverse;gap:5px;height:43px}
+ #doors #all{padding:0 6px}
+ nav i,#doors i{margin:0 2px}
+ .inside{background:#e7e8e5}
+ .inside .identity,.inside #sub,.inside #stage{color:var(--ink);text-shadow:none}
+ .inside:before{display:none}
+ .detail #color{padding:8px 14px}
+}
+@media(max-height:540px){
+ body{--gutter:2vw}#hint,#sub,#full{display:none}
+ header{top:calc(env(safe-area-inset-top) + 3%);gap:6px}
+ h1{font-size:16px}
+ .icon{width:32px;height:32px}.icon svg{width:16px;height:16px}
+ nav,#doors{gap:0;padding:3px}
+ nav button,#doors button,#doors #all{height:29px;padding:0 7px;font-size:11px}
+ footer{bottom:calc(env(safe-area-inset-bottom) + 3%)}#tone{display:none}
+ button.paint{width:25px;height:25px;padding:2px}#swatches{gap:1px}
+}
+@media(max-height:540px) and (max-width:755px){
+ header,footer{grid-template-columns:1fr auto}
+ .identity,#color,#reset{display:none}
+ nav{grid-column:1;justify-self:start}#doors{grid-column:1/-1}
+}
+@media(max-height:540px) and (max-width:620px){
+ header{display:flex;justify-content:center}nav button{padding:0 2px}
+ .actions{display:none}#doors button,#doors #all{height:35px;padding:0 3px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<canvas aria-label="三维汽车模型，可拖动旋转、双指缩放、点击车门开合"></canvas>
+<header>
+ <div class="identity"><h1></h1><p id="sub"><span id="stage"></span><span id="layout"></span></p></div>
+ <nav aria-label="视角">
+  <button data-view="0">前侧</button>
+  <button data-view="1">正侧</button>
+  <button data-view="2">后侧</button>
+  <button data-view="7">门缝</button><i></i>
+  <button data-view="3">驾驶舱</button>
+  <button data-view="4">二排</button>
+  <button data-view="5">三排</button>
+  <button data-view="6">俯视</button>
+ </nav>
+ <div class="actions">
+  <button class="icon" id="reset" aria-label="重置视角" title="重置视角"><svg viewBox="0 0 24 24"><path d="M9 4H5v4m10-4h4v4M9 20H5v-4m10 4h4v-4"/><circle cx="12" cy="12" r="3.5"/></svg></button>
+  <button class="icon" id="light" aria-label="切换车灯" title="切换车灯" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M13 5q-4 7 0 14c10-1 10-13 0-14Z M3 7h5M2 12h5M3 17h5"/></svg></button>
+  <button class="icon" id="rotate" aria-label="自动旋转" title="自动旋转" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M13 6a9.5 5.8 0 1 0 5 1.3M10 3l3.4 3-3.4 3.1"/></svg></button>
+  <button class="icon" id="full" aria-label="全屏" title="全屏"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+ </div>
+</header>
+<footer>
+ <div id="color"><div id="tone" aria-live="polite"></div><div id="swatches" role="group" aria-label="切换车漆"></div></div>
+ <div id="doors" role="group" aria-label="车门控制"><i></i><button id="all">全部开启</button></div>
+ <div id="hint"></div>
+</footer>
+<div id="cover"><strong></strong><div id="track"><span id="progress"></span></div><div role="status" id="loading">正在加载模型…</div></div>
+<!-- Studio Small 08 by Sergej Majboroda, Poly Haven, CC0 · https://polyhaven.com/a/studio_small_08 -->
+<script id="spec" type="application/json">__SPEC__</script>
+<script id="hdr" type="application/octet-stream">__HDR__</script>
+<script id="source" type="application/octet-stream">__CAR_SOURCE__</script>
+<script>__APP__</script>
+</body>
+</html>

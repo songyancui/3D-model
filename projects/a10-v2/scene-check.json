@@ -1,0 +1,39 @@
+{
+  "sha256": "bf6fd34b0ee056df8bf694806c52e13681e473567937ca3e7c2c49048febcfe6",
+  "frames": 169,
+  "fps": 24,
+  "maxPinErrorMm": {
+    "L": 0.06688703530800726,
+    "R": 0.06688703530800726
+  },
+  "reverseTransformError": 2.980232238769531e-07,
+  "closedTransformError": 0.0,
+  "unpackedImages": [],
+  "cameras": [
+    "Front  ·  63 mm",
+    "Side  ·  106 mm",
+    "Rear  ·  72 mm",
+    "Ortho  ·  75 mm",
+    "Handle  ·  82 mm",
+    "Cockpit  ·  14.92925424322961 mm",
+    "Row2  ·  15.203502426890344 mm",
+    "Top  ·  65 mm",
+    "Hero  ·  66 mm",
+    "Frontface  ·  68 mm",
+    "Driver  ·  38 mm",
+    "Seat  ·  39 mm",
+    "Seatback  ·  36 mm",
+    "Switch  ·  47 mm",
+    "Carddetail  ·  52 mm",
+    "Console  ·  30 mm",
+    "Threequarter  ·  67 mm",
+    "Aft  ·  66 mm",
+    "Rearface  ·  78 mm",
+    "Boot  ·  40 mm",
+    "Optic  ·  69 mm",
+    "Rim  ·  51 mm",
+    "Tail  ·  78 mm",
+    "Cards  ·  73 mm"
+  ],
+  "defaultCamera": "Hero  ·  66 mm"
+}
